@@ -1,0 +1,28 @@
+#Replace the vanilla GUI
+enabled = true
+#Scale all the GUI in % (50-200)
+# Default: 100
+# Range: 50 ~ 200
+guiScalePercent = 100
+#Auto-scale the GUI if don't fit in the window
+autoFitToWindow = true
+#Visible columns
+# Default: 8
+# Range: 4 ~ 12
+columns = 8
+#Visibles rows
+# Default: 6
+# Range: 3 ~ 8
+rows = 6
+#Show 3D Visor of Blocks
+showPreview = true
+#3D Visor width in pixels (64-128)
+# Default: 96
+# Range: 64 ~ 128
+previewWidth = 96
+#Autorotation in 3D visor
+autoRotate = false
+#Preview full blocks as a 3x3 wall
+wallPreview = true
+#Focus search when open the GUI
+searchAutoFocus = false

@@ -1,0 +1,5 @@
+# not part of the pack index
+README.md
+.gitignore
+.gitattributes
+.nojekyll

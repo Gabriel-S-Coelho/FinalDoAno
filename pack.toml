@@ -1,0 +1,13 @@
+name = "FinalDoAno"
+author = "FinalDoAno"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "19f34b37db5dc34f2d1fce039b313c0771551608294b407bb43045ad6e27b06f"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

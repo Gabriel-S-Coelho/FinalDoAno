@@ -1,0 +1,58 @@
+filename = 'emf_compat_create_neoforge_1.21.1_2.1.1.jar'
+name = 'EMF Compat: Create'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.1.1'
+
+[download]
+hash = '139a19b98d2330d3d96a5e346616d6f5f98f6ac8fba3a58de82d3f7a59729f42a03bfe93591ba31e632b7d064a8f82b3e982c717c3e1e790742c544c3f040da8'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/J9McOdzy/versions/w9CLlrNR/emf_compat_create_neoforge_1.21.1_2.1.1.jar'
+
+[update.modrinth]
+mod-id = 'J9McOdzy'
+version = 'w9CLlrNR'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'I3mWDgfy'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '4I1XuqiY'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'aq9qUUQG'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'zxlsvyWp'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'micg1iTH'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'hbGct5uU'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'oWaK0Q19'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'MPCX6s5C'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'NnSJuVRa'
+type = 'OPTIONAL'

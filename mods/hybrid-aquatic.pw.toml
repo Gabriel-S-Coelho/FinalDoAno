@@ -1,0 +1,38 @@
+filename = 'hybrid_aquatic-neoforge-1.21.1-1.7.5.jar'
+name = 'Hybrid Aquatic'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'mc1.21.1-1.7.5-neoforge'
+
+[download]
+hash = 'f4a1df076705d13fe94ef584633ec904d3ddf4df636a6fbb758bc70c47f9fa4ec70ede94f3eebe5639552c3126befb834c51fd700c757d5a74c63f5317e6cd76'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/HH4FjUqN/versions/pcVzvhyp/hybrid_aquatic-neoforge-1.21.1-1.7.5.jar'
+
+[update.modrinth]
+mod-id = 'HH4FjUqN'
+version = 'pcVzvhyp'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'vvuO3ImH'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ordsPcFz'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'XaDC71GB'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '8BmcQJ2H'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'yv9f5EAG'
+type = 'REQUIRED'

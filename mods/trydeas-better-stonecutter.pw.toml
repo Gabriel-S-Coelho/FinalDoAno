@@ -1,0 +1,19 @@
+filename = 'trydeas_better_stonecutter-1.2.0-neoforge-1.21.1.jar'
+name = 'Trydeas: Better Stonecutter'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.2.0'
+
+[download]
+hash = '5e2d7a3d84968c67881e9e70b8c773f6d278ba6f56bc7e2730b0b5b556066185d5e63bbb42dded425464ef39b0cc2c67f4389bda4a510aa4f0f2442791a5e6f7'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/kkNLpZtt/versions/zVkqmrMe/trydeas_better_stonecutter-1.2.0-neoforge-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'kkNLpZtt'
+version = 'zVkqmrMe'

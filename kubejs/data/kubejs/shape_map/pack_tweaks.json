@@ -1,0 +1,16 @@
+{
+  "priority": 600,
+  "add": {
+    "minecraft:bamboo_planks": [
+      "minecraft:bamboo_mosaic",
+      "minecraft:bamboo_mosaic_slab",
+      "minecraft:bamboo_mosaic_stairs"
+    ]
+  },
+  "remove": {
+    "minecraft:bamboo_mosaic": [
+      "minecraft:bamboo_mosaic_slab",
+      "minecraft:bamboo_mosaic_stairs"
+    ]
+  }
+}

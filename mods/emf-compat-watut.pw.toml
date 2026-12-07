@@ -1,0 +1,30 @@
+filename = 'emf_compat_watut_neoforge_1.21.1_1.1.0.jar'
+name = 'EMF Compat: WATUT'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.0'
+
+[download]
+hash = '8c4c2ea5392cdf66f5bc3fdbe829da66e34d174a01f9ac47f31775f176d459c2075339768f141409819cdfed8e78a0c143da98c64d5d5c5946f50e4b8d678de2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/PIxeWxJ0/versions/6nj11UwF/emf_compat_watut_neoforge_1.21.1_1.1.0.jar'
+
+[update.modrinth]
+mod-id = 'PIxeWxJ0'
+version = '6nj11UwF'
+
+[[x-prismlauncher-dependencies]]
+addonId = '4I1XuqiY'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AtB5mHky'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'hbGct5uU'
+type = 'REQUIRED'

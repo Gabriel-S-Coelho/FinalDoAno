@@ -1,0 +1,26 @@
+filename = 'hapi-neoforge-1.21.1-1.2.1.jar'
+name = 'Hybrid API [HAPI]'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'mc1.21.1-1.2.1-neoforge'
+
+[download]
+hash = '0ad22b66609299ccad59b46ee983af5d1e613fe142646cfcaa3b88952f179422c6a39e068007e65d692f92c5c6c392a51626f62b79ad1d92a2f8f1f160d9f167'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/yv9f5EAG/versions/OtU8hJkr/hapi-neoforge-1.21.1-1.2.1.jar'
+
+[update.modrinth]
+mod-id = 'yv9f5EAG'
+version = 'OtU8hJkr'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ordsPcFz'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '8BmcQJ2H'
+type = 'REQUIRED'

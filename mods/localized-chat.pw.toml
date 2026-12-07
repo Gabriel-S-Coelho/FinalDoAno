@@ -1,0 +1,19 @@
+filename = 'LocalizedChat-neoforge-1.21.1-5.4.0.jar'
+name = 'Localized Chat'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '5.4.0'
+
+[download]
+hash = '79ed07da5b91849bbbceadd16affd5c7c7c80e61763a5554fc12ba773b662225be1e52580fb7a79387b245993b5f01848c47421fe406ca333b6e134b3ff92112'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/c8zyAYHe/versions/fudezCG6/LocalizedChat-neoforge-1.21.1-5.4.0.jar'
+
+[update.modrinth]
+mod-id = 'c8zyAYHe'
+version = 'fudezCG6'

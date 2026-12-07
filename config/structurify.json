@@ -1,0 +1,70 @@
+{
+  "config_version": "2.0.43",
+  "config_datetime": "2026-12-02_21-46-04",
+  "general": {},
+  "structure_namespaces": [],
+  "structures": [],
+  "structure_sets": [
+    {
+      "name": "mns:copper_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "mns:crimson_forge",
+      "is_disabled": true
+    },
+    {
+      "name": "mns:large_house_1",
+      "is_disabled": true
+    },
+    {
+      "name": "mns:medium_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mns:medium_house_2",
+      "is_disabled": true
+    },
+    {
+      "name": "mns:mega_arenas",
+      "is_disabled": true
+    },
+    {
+      "name": "mns:mega_fortress",
+      "is_disabled": true
+    },
+    {
+      "name": "mns:nether_tower",
+      "is_disabled": true
+    },
+    {
+      "name": "mns:sword",
+      "is_disabled": true
+    },
+    {
+      "name": "mns:train",
+      "is_disabled": true
+    },
+    {
+      "name": "mns:warped_dome",
+      "is_disabled": true
+    },
+    {
+      "name": "mns:warped_house",
+      "is_disabled": true
+    },
+    {
+      "name": "mns:warped_pool",
+      "is_disabled": true
+    },
+    {
+      "name": "netherexp:chapel",
+      "is_disabled": true
+    },
+    {
+      "name": "netherexp:sanctum",
+      "is_disabled": true
+    }
+  ],
+  "structure_template_pools": []
+}

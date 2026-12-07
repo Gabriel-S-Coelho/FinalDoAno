@@ -1,0 +1,19 @@
+filename = 'smallships-neoforge-1.21.1-2.0.2.jar'
+name = 'Small Ships'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.0.2-neoforge-1.21.1'
+
+[download]
+hash = '3ca7ec4a9f6800a5e9f90cb273e8495c5919c2d9a0707160a1d4391fa11c5525e3f76038f877023929d3e3104b3df79e8afc1138de0f7df64530649cb3b76d20'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rGWEHQrP/versions/2iLK0Wz6/smallships-neoforge-1.21.1-2.0.2.jar'
+
+[update.modrinth]
+mod-id = 'rGWEHQrP'
+version = '2iLK0Wz6'

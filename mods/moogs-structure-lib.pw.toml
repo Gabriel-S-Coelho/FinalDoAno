@@ -1,0 +1,19 @@
+filename = 'MoogsStructureLib-neoforge-1.21.1-4.1.0.jar'
+name = "Moog's Structure Lib (moogs_structures)"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '4.1.0-neoforge-1.21.1'
+
+[download]
+hash = '88c2f5bbb154af495d852cf6d733d5ce56cbf2bbef64e29bdf140d9c9177714f80ea643964c1b7148fc237c21f887d6d05ed50bc18f69c9b190d73131fd4314e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1oUDhxuy/versions/yjcoNVeN/MoogsStructureLib-neoforge-1.21.1-4.1.0.jar'
+
+[update.modrinth]
+mod-id = '1oUDhxuy'
+version = 'yjcoNVeN'

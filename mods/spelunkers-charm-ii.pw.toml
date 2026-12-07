@@ -1,0 +1,22 @@
+filename = 'spelunkers_charm-5.1.0.jar'
+name = "Spelunker's Charm II"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '5.1.0'
+
+[download]
+hash = 'ef477ea698f6aca3b308d5e64d4ff71f8d06f3302c691582d1c378b598ccba72d3f6dc03720a5574d438670318aff378a8d7b597010334dee9bc58d6f53bd75f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/WKLy3h5B/versions/TuGk61lr/spelunkers_charm-5.1.0.jar'
+
+[update.modrinth]
+mod-id = 'WKLy3h5B'
+version = 'TuGk61lr'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'kkmrDlKT'
+type = 'REQUIRED'

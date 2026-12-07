@@ -1,0 +1,19 @@
+filename = 'jeioptimizer-1.21.1-1.2.3-19.76.jar'
+name = 'JEIOptimizer'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.2.3-19.76'
+
+[download]
+hash = '65dcfc0c5596ec01a52cbdc4277878f2adae3ba0a1b5cc65d0516abca0aed7f9f47b7172adcc12406cf776c9707ecebc318b8c676a4e3bbe97dadf46766fe8e4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/GRvMb5oF/versions/EaulIFkA/jeioptimizer-1.21.1-1.2.3-19.76.jar'
+
+[update.modrinth]
+mod-id = 'GRvMb5oF'
+version = 'EaulIFkA'

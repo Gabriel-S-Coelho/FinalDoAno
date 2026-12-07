@@ -1,0 +1,22 @@
+filename = 'vb-compat-2.4-1.21.1.jar'
+name = 'Vanilla Backport Compat'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.4'
+
+[download]
+hash = 'dde1c04c9928bd487acff67af60232d71d68315d76e896c833c432940651ab37b24c792cf15104afa21b0aa7eaf102c62bc1177bfae8845d00bf6cfbdecc6e03'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/jcYHXHwz/versions/ctCEguuC/vb-compat-2.4-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'jcYHXHwz'
+version = 'ctCEguuC'
+
+[[x-prismlauncher-dependencies]]
+addonId = '6xwxDTgf'
+type = 'REQUIRED'

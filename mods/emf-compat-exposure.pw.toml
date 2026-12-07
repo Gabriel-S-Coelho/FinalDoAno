@@ -1,0 +1,30 @@
+filename = 'emf_compat_exposure_neoforge_1.21.1_1.0.1.jar'
+name = 'EMF Compat: Exposure'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.1'
+
+[download]
+hash = '779b8e646d74bae0b8784ffd72fd146f0f3e8168c2e52a16062a96cad430da329db82ecaa46c1e882761d6a17965913d5ca01c94ed630451feaf45dc20c5d348'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/mHqWFw6Z/versions/nEKhsjXJ/emf_compat_exposure_neoforge_1.21.1_1.0.1.jar'
+
+[update.modrinth]
+mod-id = 'mHqWFw6Z'
+version = 'nEKhsjXJ'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'hB899VmG'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'hbGct5uU'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '4I1XuqiY'
+type = 'REQUIRED'

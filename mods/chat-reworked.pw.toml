@@ -1,0 +1,22 @@
+filename = 'ChatReworked-neoforge-1.21.1-1.3.6.jar'
+name = 'Chat Reworked'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.3.6'
+
+[download]
+hash = 'ee1878b162d36bb6b5e5e5992f852c62c7374453ee49645c8f5785d6d734438e19be8df917051bb51bba993d9b7c97511c4dea516824ade21c4395161fdd25d6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/oSjkVADK/versions/hN9tRc3Z/ChatReworked-neoforge-1.21.1-1.3.6.jar'
+
+[update.modrinth]
+mod-id = 'oSjkVADK'
+version = 'hN9tRc3Z'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'MBAkmtvl'
+type = 'REQUIRED'
