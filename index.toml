@@ -1852,6 +1852,10 @@ file = "defaultconfigs/biolith/general.json"
 hash = "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
 
 [[files]]
+file = "index.html"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
@@ -1918,8 +1922,18 @@ hash = "4637597d6c2055bc87f20251d81cbe964b948f0aafb409cb8c5cb36c27e7f480"
 metafile = true
 
 [[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "c81b79ed857617a923be2ce6e7cb96690782c9c4125fd4a4151a5a877e5fc17c"
+metafile = true
+
+[[files]]
 file = "mods/amendments.pw.toml"
 hash = "6ff026a3e739ddb0f4a8ab48b3fd491b26e6bf5428e315880593413e1a807956"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "ef87f9a4ff06ab8e3f1346d02fd5af5a65a99f47f0a37d63624bada430f3c3e4"
 metafile = true
 
 [[files]]
@@ -2593,6 +2607,11 @@ hash = "04a191731c831231b0723e0d2941bd623659b4eda3452e233cffc017520bccf6"
 metafile = true
 
 [[files]]
+file = "mods/natural-temperature.pw.toml"
+hash = "b47845ff8ea1a34f41790e308ddd7a047ebccb29be9dd878ff2cf8790aba90d3"
+metafile = true
+
+[[files]]
 file = "mods/netherportalfix.pw.toml"
 hash = "8d683960b8fdd2cb4a08b84491217016dca7d4922db0942bc27c41cb454b0af8"
 metafile = true
@@ -2770,6 +2789,11 @@ metafile = true
 [[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "e43465d0682ebc6b64685bd14bdb034051a8bc528508adae5f1d36c5f95f56a9"
+metafile = true
+
+[[files]]
+file = "mods/tectonic.pw.toml"
+hash = "9bb058861389c31df8c9cb5254336c7ad4988d8383aa631218a3365af0514abf"
 metafile = true
 
 [[files]]
