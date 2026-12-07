@@ -42,6 +42,41 @@ ServerEvents.recipes(event => {
 })
 
 
+// =====================================================================
+// Locator compass balance
+// The default recipes are very cheap for how much they skip exploration.
+// Each one now needs an expensive item in the top-middle slot.
+// (The repair recipes, compass + compass, are left as they are.)
+// =====================================================================
+ServerEvents.recipes(event => {
+  // --- Explorer's Compass (finds structures): top cracked brick -> nether star ---
+  event.remove({ id: 'explorerscompass:explorers_compass' })
+  event.shaped('explorerscompass:explorerscompass', [
+    'WNW',
+    'SCS',
+    'WSW'
+  ], {
+    W: 'minecraft:cobweb',
+    N: 'minecraft:nether_star',
+    S: 'minecraft:cracked_stone_bricks',
+    C: 'minecraft:compass'
+  }).id('kubejs:explorerscompass/explorers_compass')
+
+  // --- Nature's Compass (finds biomes): top log -> diamond ---
+  event.remove({ id: 'naturescompass:natures_compass' })
+  event.shaped('naturescompass:naturescompass', [
+    'SDS',
+    'LCL',
+    'SLS'
+  ], {
+    S: '#minecraft:saplings',
+    D: 'minecraft:diamond',
+    L: '#minecraft:logs',
+    C: 'minecraft:compass'
+  }).id('kubejs:naturescompass/natures_compass')
+})
+
+
 
 // =====================================================================
 // ClutterNoMore conflicts

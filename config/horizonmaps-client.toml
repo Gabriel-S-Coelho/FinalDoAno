@@ -1,0 +1,40 @@
+#Fill Xaero's World Map with terrain from Distant Horizons' LOD data.
+enabled = true
+
+#How far from the player to fill, in Xaero map regions (1 region = 512 blocks).
+#0 = derive it from Distant Horizons' LOD render distance.
+#Range: 0 ~ 128
+radius_regions = 0
+
+#How often each region in range is checked for DH data that isn't on the map yet.
+#This check only reads DH; the map region is only loaded when DH has something new.
+#Range: 1 ~ 600
+probe_seconds = 5
+
+#How often coarse DH tiles on the map are checked for finer DH data.
+#Range: 30 ~ 86400
+upgrade_check_seconds = 300
+
+#A region is only redrawn for finer DH data once at least this many of its chunks (of 1024) would improve.
+#Newly available terrain in empty (black) areas is always added.
+#Range: 1 ~ 1024
+min_upgrade_chunks = 64
+
+#Minimum time between two map reloads this mod asks for on the same region.
+#Doubles (up to 16x) each time such a reload finds nothing to change.
+#Range: 0 ~ 86400
+region_cooldown_seconds = 180
+
+#How many map regions may be loading or waiting for DH data at once.
+#Range: 1 ~ 16
+max_regions_in_flight = 3
+
+#Render-thread time per client tick spent copying DH data into map tiles, in microseconds.
+#Range: 200 ~ 20000
+frame_budget_micros = 2000
+
+#Coarsest DH detail level used when full-resolution data is missing
+#(0 = full blocks only, 1 = 2x2 blocks, 2 = 4x4, ... up to 6 = 64x64).
+#Range: 0 ~ 6
+max_detail_level = 4
+

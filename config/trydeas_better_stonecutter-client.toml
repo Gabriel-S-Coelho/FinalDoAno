@@ -7,11 +7,11 @@ guiScalePercent = 100
 #Auto-scale the GUI if don't fit in the window
 autoFitToWindow = true
 #Visible columns
-# Default: 8
+# Default: 4
 # Range: 4 ~ 12
 columns = 8
 #Visibles rows
-# Default: 6
+# Default: 5
 # Range: 3 ~ 8
 rows = 6
 #Show 3D Visor of Blocks
@@ -26,3 +26,5 @@ autoRotate = false
 wallPreview = true
 #Focus search when open the GUI
 searchAutoFocus = false
+#Remember the last selected recipe per input item
+rememberLastRecipe = true

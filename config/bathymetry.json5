@@ -1,7 +1,7 @@
 {
-  "smoothing_radius": 3,
+  "smoothing_radius": 6,
   "underwater_fog": false,
-  "deep_fog_distance": 0.5,
+  "deep_fog_distance": 0.25,
   "deep_depth": 20,
   "smooth_edges": true,
   "shallow_tint": "#FFFFFF",

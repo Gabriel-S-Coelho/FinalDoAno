@@ -193,7 +193,7 @@
 
 [tools]
 	candy = false
-	altimeter = false
+	altimeter = true
 	confetti_popper = false
 
 	[tools.quiver]
