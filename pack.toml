@@ -1,12 +1,12 @@
 name = "FinalDoAno"
 author = "FinalDoAno"
-version = "0.1.3"
+version = "0.1.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c0dc26a3a6f2597f0b1df60f56d153d4c3a136629383f11a452e1cb35a18e241"
+hash = "6977aec9f61a08e357ca83459bf3e52bd41a77956f0a4e4a693456ac79e14d23"
 
 [versions]
 minecraft = "1.21.1"

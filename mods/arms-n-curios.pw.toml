@@ -1,0 +1,26 @@
+filename = 'armsncurios-1.0.1-1.21.1.jar'
+name = "Arms 'n Curios"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.1-1.21.1'
+
+[download]
+hash = '840986df37c1f8a72b154b80f624abe19f04a253513224dad1d61ca2f86f4d5d1ab91b06c3708508e15d5b41893d9983ad72bfd8020c230cebc70888f8a0d176'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/eO9EDeHR/versions/croCkIIY/armsncurios-1.0.1-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'eO9EDeHR'
+version = 'croCkIIY'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'vvuO3ImH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'yOy4oSzi'
+type = 'REQUIRED'

@@ -47,6 +47,7 @@
     "villager_profession": true,
     "mob_breeding": true,
     "entity_health.icons_per_line": 10,
+    "fluid_storage.potion_effects": "OFF",
     "total_enchantment_power": true,
     "potion_effects": true,
     "painting": true,

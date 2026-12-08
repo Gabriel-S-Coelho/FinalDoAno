@@ -1,0 +1,18 @@
+filename = 'mt-artifice-hand-fix-0.1.1.jar'
+name = "Iron's Arms 'n Artifice Hand Fix"
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'mt-artifice-hand-fix-0.1.1.jar'
+
+[download]
+hash = '9657e76baa0220de7dce39d0dd766c4f1ddc1538'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 9097280
+project-id = 1733249

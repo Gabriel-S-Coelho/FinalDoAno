@@ -11,10 +11,16 @@ minecraft:armadillo
 supplementaries:shulker_shell
 minecraft:copper
 createnuclear:anti_radiation_suit
+create_nj:netherite_
 ars_nouveau:an_light
 ars_nouveau:an_medium
 ars_nouveau:an_heavy
 crittersandcompanions:acorn
+create_sa:invisible
+create_sa:brass
+create_sa:copper
+create_sa:zinc
+create_sa:slime
 ars_elemental:light_fire
 ars_elemental:light_water
 ars_elemental:light_earth

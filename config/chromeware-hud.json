@@ -1,0 +1,14 @@
+{
+  "target": {
+    "scale": 1.0,
+    "visible": true,
+    "x": 0.9619438,
+    "y": 0.5
+  },
+  "inventory_button": {
+    "scale": 1.0,
+    "visible": true,
+    "x": 0.5005855,
+    "y": 0.7122538
+  }
+}
