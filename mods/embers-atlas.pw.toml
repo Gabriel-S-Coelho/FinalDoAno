@@ -1,0 +1,22 @@
+filename = 'embersatlas-neoforge-1.21.1-1.1.1.jar'
+name = "Ember's Atlas"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.1+neoforge-1.21.1'
+
+[download]
+hash = '43043a21f2cd22d13683f1a7bf4c9f418a3e1f410587eb20dd5b087a66211ac073a27eb2b25899af9896b668df77b8286a5e0f420f5d5c90e0cf5f30525b4895'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/dssQIXdp/versions/Slhtt1uQ/embersatlas-neoforge-1.21.1-1.1.1.jar'
+
+[update.modrinth]
+mod-id = 'dssQIXdp'
+version = 'Slhtt1uQ'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'umyGl7zF'
+type = 'OPTIONAL'

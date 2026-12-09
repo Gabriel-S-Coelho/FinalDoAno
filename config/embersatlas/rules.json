@@ -1,0 +1,37 @@
+{
+  "default": {
+    "minimap": "false",
+    "world_map": "allow",
+    "waypoints": "allow",
+    "coordinates": "false",
+    "teleport": "op",
+    "radar_players": "false",
+    "radar_hostile": "false",
+    "radar_passive": "false",
+    "cave_map": "false",
+    "sharing": "allow",
+    "map_modes": "allow",
+    "slime_chunks": "allow",
+    "radar_items": "allow",
+    "team_map": "allow",
+    "server_map": "allow",
+    "lod_map": "allow",
+    "mapping": "false",
+    "cave_layers": "false",
+    "map_import": "allow",
+    "minimap_radius": 0,
+    "reveal_radius": 0
+  },
+  "dimensions": {},
+  "tiers": [],
+  "overrides": [],
+  "structures": {
+    "auto_mark": [
+      "*"
+    ],
+    "range": 160,
+    "icons": {}
+  },
+  "local_ping_range": 64,
+  "bonfire_markers": true
+}

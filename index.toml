@@ -654,20 +654,20 @@ file = "config/ars_nouveau/rewind.toml"
 hash = "927983e00266b0b3af2d78c1d5c10e791ed052e3cd8e525cc1bdb773845e921e"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_3r.cfe"
-hash = "2907ad9cd5f060dac05866b223f7c79f52d2971dfd10bc90a734ee7792efe5cc"
+file = "config/ars_nouveau/search_index/_3t.cfe"
+hash = "9452a7e30e6090131808f5c443e41638b017d78442388ac5a6ccbfb7bb4c405d"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_3r.cfs"
-hash = "6ee9c63c30a37f79c60340de94941f3a185b0e5648fb64f27252cb363d879b06"
+file = "config/ars_nouveau/search_index/_3t.cfs"
+hash = "d0d3da61a618d6a056040dab5dacf430c38d4b41cbac37067a28df4ff40a7376"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_3r.si"
-hash = "86150e87bcc8a67642f52fe5a2a9e8a388396f318ef205a3adb3cc4d7443f69a"
+file = "config/ars_nouveau/search_index/_3t.si"
+hash = "3f0d369caa5d86b429552a90df951ce872d532bd159de2c71ef1ba166b2a53ff"
 
 [[files]]
-file = "config/ars_nouveau/search_index/segments_3s"
-hash = "d810c447a4cdd3e5677156ad500f174b7a5c3f7ee38c3a2c8e01f3be12ba6fba"
+file = "config/ars_nouveau/search_index/segments_3u"
+hash = "ebb33484301c41cd7f2b2823c4d23297e2d8a360f77c2eccedd8b23a799cf00c"
 
 [[files]]
 file = "config/ars_nouveau/search_index/write.lock"
@@ -691,7 +691,7 @@ hash = "905b7927ecc409189852c4b793cffd7cd0016d41eca2f8477cd8916b5bb597c2"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "dc487854b4b67a0b25a22b05ecae8e09e2b5522905396ba1f8fd09ec71d96c61"
+hash = "9f4fad01267af9e01efa3b2ac45d1677308eab4dd3f136a881489746ae0603a5"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -796,7 +796,7 @@ hash = "83f9e48ab5c5a2312f73bcf165d674e5969483f05f20349d2053621b498ed2de"
 
 [[files]]
 file = "config/chunksmith/tasks/minecraft/overworld.properties"
-hash = "276e16921d0dfd5efecb6649fd81e954461e3f3d6752723897a10531c2cc6f12"
+hash = "8747b361b8ef391fd8802b19742e2c349c66fef8da132247db1d942678d0ca0d"
 
 [[files]]
 file = "config/clutternomore/client.toml"
@@ -1043,6 +1043,14 @@ file = "config/dungeonconfig/dungeonconfig.json5"
 hash = "5df33a55d688eb2dea2e918cd698ccbbd84fc9993bb9f74849bac5482e7c1595"
 
 [[files]]
+file = "config/embersatlas/client.json"
+hash = "1be64390cd1479ce28341f80d02b58b5accad9a9663d775eeca1fa97257e5e05"
+
+[[files]]
+file = "config/embersatlas/rules.json"
+hash = "5ca247863822765a812a77c5c5f858547f4d38fd98fbd0b17c52c035c97095f1"
+
+[[files]]
 file = "config/emf_compat.json"
 hash = "840e66ab53723e91c5d48bb2f8d495860a55e24364bace65b06d25a731097643"
 
@@ -1128,7 +1136,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "6c70f6fe80c36f9b28c848a77f27c3e2b76d5918a76be7201a901b6129ffb2d8"
+hash = "171d3c180cdc4d181a9db9008c5cd42ecfbf60dab918cfb41964424066dc3fff"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -1140,7 +1148,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "92fd79c5b54ca1b2522f51fed300c31ca46bcbdfcd9a2eb71c44f2c46265779e"
+hash = "89ed90cbbf144eafe2c715fb2d0ace2e9643086367340b034b8dfd862b4ff028"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -1293,7 +1301,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "61703b7ddab89ebb40e0cbbbde0faacd0b523101df033a54a9118d4e9c2438d5"
+hash = "4427fa9b4e321b05e1c3252d6e0cedf2c8017cfa67dadcca0a3e4d9c11c4d141"
 preserve = true
 
 [[files]]
@@ -1375,6 +1383,10 @@ hash = "cec7223a042307a60383acc626556d5aa4083abf9d0e6ac9a5cfde351feda4c7"
 [[files]]
 file = "config/jumpoverfences-client.toml"
 hash = "02826f4ffd366c642cfcbe8fea4ed689d2c17c8ee01bcc70acba672b0d8551ef"
+
+[[files]]
+file = "config/keybindatlas-client.toml"
+hash = "6ecf551fce2f218e9665c014ee4a75407987d85fdf4049ef4f534a0441a0c139"
 
 [[files]]
 file = "config/konkrete/locals/de_de.local"
@@ -2574,6 +2586,11 @@ hash = "c8bbb92a2feb0b02431c27f815727f3145ad88fe08c9096ef72688f2eec3a403"
 metafile = true
 
 [[files]]
+file = "mods/embers-atlas.pw.toml"
+hash = "542140fc42a1d720578cf226e022fc9185c70f6119c7835d980ad15b88b99f4d"
+metafile = true
+
+[[files]]
 file = "mods/emf-compat-core.pw.toml"
 hash = "5a8efe34b5a7315cb3c968ec55b54216b842641936216f6a5940833425d9ea73"
 metafile = true
@@ -2651,11 +2668,6 @@ metafile = true
 [[files]]
 file = "mods/extra-gauges.pw.toml"
 hash = "8bce2b9382a91da6877a8417fdcf1d5b241f484e38eca885bbc66142b5450f12"
-metafile = true
-
-[[files]]
-file = "mods/fair-play-for-xaeros-maps.pw.toml"
-hash = "bfc5b3d5d4a72c0b88164984ce185a02ab856b334391821edf6b06c29f20eac8"
 metafile = true
 
 [[files]]
@@ -2851,6 +2863,11 @@ metafile = true
 [[files]]
 file = "mods/jump-over-fences.pw.toml"
 hash = "ce570a3a932e488f4327218df326ac2225face7dca9610884ca93e31f57a8390"
+metafile = true
+
+[[files]]
+file = "mods/keybind-atlas.pw.toml"
+hash = "9c354b385bab9723470323255e3fceca448d0f20f73510c1883465423ad7e79c"
 metafile = true
 
 [[files]]
@@ -3216,16 +3233,6 @@ metafile = true
 [[files]]
 file = "mods/what-are-they-up-to.pw.toml"
 hash = "e7cd0db8f6b6b10dfc29b6b0237ac198e632339ffe8adec4902b0722dd361abf"
-metafile = true
-
-[[files]]
-file = "mods/xaeros-minimap.pw.toml"
-hash = "5cfd660f3b52f21b2ac20d848a0fe46b1a98d76ea84f7cdfa43ca2a0a4577298"
-metafile = true
-
-[[files]]
-file = "mods/xaeros-world-map.pw.toml"
-hash = "ad2c255e0005718eee2d0b1f99a2cfc8fe8f95c2bbd267c7a0f95862e8d48bbc"
 metafile = true
 
 [[files]]

@@ -1,0 +1,21 @@
+{
+  "minimapEnabled": false,
+  "theme": "embersatlas:antique",
+  "hillShading": 70,
+  "heightLines": 110,
+  "terrainShadows": 120,
+  "treeContrast": 150,
+  "autoMarkStructures": false,
+  "radarPlayers": false,
+  "radarHostile": false,
+  "radarPassive": false,
+  "radarPlayerHeads": false,
+  "radarItemRarity": false,
+  "radarItemIcons": false,
+  "radarPlayerNames": false,
+  "radarTeammates": false,
+  "radarMobFaces": false,
+  "waypointBeams": false,
+  "waypointLabels": false,
+  "minimapUpdateRate": 10
+}
