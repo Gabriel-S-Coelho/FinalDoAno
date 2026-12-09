@@ -1,0 +1,92 @@
+{
+	// Multiplies the base enchantment capacity and all gains by this value. 1.0 is recommended.
+	"capacity_multiplier": 1.0,
+	// Default relic capacity of an item, recommended is 2 but 1 could provide for more interesting gameplay.
+	"base_relic_capacity": 2,
+	// XP is by default disabled in Ascendant Arcana, but can be optionally enabled and is fully supported if you do so.
+	"disable_xp": false,
+	// If XP is enabled, should enchantments require XP to obtain?
+	"recipes_use_xp": true,
+	// Levels are linear if enabled. This adjusts the XP required to level up each time. Setting this to 0 disables it.
+	"xp_per_level": 30,
+	/* The mining speed multiplier applied to all mining tools. This should include modded tools as well. Vanilla
+	   values would be 1.0F. The default 2.75F is selected so that the 50% Ascendant Haste relic bonus is slightly
+	   better than Efficiency 5 on a Netherite Pickaxe.
+	*/
+	"mining_speed_multiplier": 1.75,
+	// Some vanilla mobs drop relics on death, like Witches, Wither Skeletons, and bosses. Recommended.
+	"add_relics_to_entities": true,
+	// Relics are automatically added to ANY chest loot table containing an enchanted book. Recommended.
+	"add_relics_to_chests": true,
+	// Add restorine to any chests containing amethyst shards or diamonds
+	"add_restorine_to_chests": true,
+	// Add unique boss drops, like the Warden Heart. Disabling this will make some enchantments unobtainable.
+	"add_boss_drops": true,
+	/* While this is enabled all infusion type recipes will be ignored, relic infusion cannot be done at the
+	   Smithing Table, and the Infusion Smithing Template item will not be registered.
+	*/
+	"anvil_relics": false,
+	// Enchanted Books can only have one enchantment on them. Otherwise, they use the regular capacity system.
+	"single_enchantment_books": true,
+	// Enchanted Books placed in Chiseled Bookshelves near an Enchanting Table will remove the scrap cost for that enchantment.
+	"books_remove_scrap_cost": true,
+	/* The amount of tiers having an Enchanted Book in a Chiseled Bookshelf bypasses.
+	   
+	   For example, if this is set to 1 and you have a Miasma book in a nearby bookshelf you could now
+	   enchant Miasma at Rare tier instead of Very Rare. If this is set to 4, books would completely
+	   remove the power tier requirement at the enchanting table. Setting this to 0 disables this feature.
+	*/
+	"books_tier_bypass": 4,
+	/* The maximum horizontal range for bookshelf detection for Enchantment Tables. Unlike vanilla, non-bookshelf
+	   blocks do not detract from this maximum. The lowest this value can be set is 2.
+	*/
+	"bookshelf_detection_width": 8,
+	/* The maximum vertical range for bookshelf detection for Enchantment Tables. Unlike vanilla, non-bookshelf
+	   blocks do not detract from this maximum. The lowest this value can be set is 1.
+	*/
+	"bookshelf_detection_height": 3,
+	/* Ascendant Arcana disables many vanilla enchantments because they stress the capacity system too much with
+	   'required' enchantments. Enchantments are generally meant to be more interesting and meaningfully impactful
+	   but this list is configurable so you can enable or disable whatever you want.
+	   
+	   Do note that most enchantments on this list by default DO NOT come with recipes, so in order to see them in
+	   the Enchanting Table you must create your own enchantment recipes for them with a datapack.
+	*/
+	"disabled_enchantments": [
+		"minecraft:protection",
+		"minecraft:sharpness",
+		"minecraft:efficiency",
+		"minecraft:quick_charge",
+		"minecraft:power",
+		"minecraft:bane_of_arthropods",
+		"minecraft:blast_protection",
+		"minecraft:projectile_protection",
+		"minecraft:fire_protection",
+		"minecraft:smite",
+		"minecraft:impaling",
+		"minecraft:mending",
+		"minecraft:unbreaking",
+		"majruszsenchantments:misanthropy",
+		"majruszsenchantments:gold_fuelled",
+		"majruszsenchantments:smelter",
+		"majruszsenchantments:magic_protection",
+		"majruszsenchantments:dodge",
+		"majruszsenchantments:enlightenment",
+		"majruszsenchantments:immortality"
+	],
+	// Items which have their base relic capacity value overwritten.
+	"base_relic_capacity_overrides": {
+		"minecraft:crossbow": 1
+	},
+	/* Items which have their base enchantment capacity overwritten. The default enchantment capacity of an item
+	   is determined by the vanilla enchantability stat of the item's material. For example, Diamond is 10 and
+	   Netherite is 15. Items with an enchantability of 1 have their capacity increased to 10 by default.
+	*/
+	"base_enchantment_capacity_overrides": {
+		"minecraft:shield": 15,
+		"minecraft:enchanted_book": 12,
+		"minecraft:crossbow": 20,
+		"minecraft:bow": 20,
+		"minecraft:trident": 15
+	}
+}

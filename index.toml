@@ -654,20 +654,20 @@ file = "config/ars_nouveau/rewind.toml"
 hash = "927983e00266b0b3af2d78c1d5c10e791ed052e3cd8e525cc1bdb773845e921e"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_3t.cfe"
-hash = "9452a7e30e6090131808f5c443e41638b017d78442388ac5a6ccbfb7bb4c405d"
+file = "config/ars_nouveau/search_index/_41.cfe"
+hash = "2bc682982b5e1872d17b1ae700f0447f8628836998b534b9fa9d8e0c449ecacd"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_3t.cfs"
-hash = "d0d3da61a618d6a056040dab5dacf430c38d4b41cbac37067a28df4ff40a7376"
+file = "config/ars_nouveau/search_index/_41.cfs"
+hash = "068a0fc965dc0bf540c365ab7b82e8b184b513718adb3686d1faefdeb97c0890"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_3t.si"
-hash = "3f0d369caa5d86b429552a90df951ce872d532bd159de2c71ef1ba166b2a53ff"
+file = "config/ars_nouveau/search_index/_41.si"
+hash = "c3aafc50aff640a88c92118c4ff9da9ca3ae38b25d158b4c647401c9218b2ae9"
 
 [[files]]
-file = "config/ars_nouveau/search_index/segments_3u"
-hash = "ebb33484301c41cd7f2b2823c4d23297e2d8a360f77c2eccedd8b23a799cf00c"
+file = "config/ars_nouveau/search_index/segments_42"
+hash = "10eef3d47625fd2820b346a7e11605fbc8e0f4ac7b10e0b3db262a8b25212ac4"
 
 [[files]]
 file = "config/ars_nouveau/search_index/write.lock"
@@ -690,8 +690,16 @@ file = "config/artifacts/items.toml"
 hash = "905b7927ecc409189852c4b793cffd7cd0016d41eca2f8477cd8916b5bb597c2"
 
 [[files]]
+file = "config/ascendant_arcana/client.json5"
+hash = "f16728589a5afea8f93a801240dc5b79d638caad7fdec90810ece0eba0932290"
+
+[[files]]
+file = "config/ascendant_arcana/server.json5"
+hash = "43391f5e5eb093ca93c4e46086e4a2f5d975500e041ce18ebff7e5e54af01b17"
+
+[[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "9f4fad01267af9e01efa3b2ac45d1677308eab4dd3f136a881489746ae0603a5"
+hash = "667482749612e31d62dbe3900bed9fe04962828e105c816ec41d875087613d86"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -792,11 +800,11 @@ hash = "38cc363f289f528d606035f4f9d9f84c02e8e0d1903078b99a33e78fd00d1708"
 
 [[files]]
 file = "config/chunksmith/config.json"
-hash = "83f9e48ab5c5a2312f73bcf165d674e5969483f05f20349d2053621b498ed2de"
+hash = "869d8356c982b1a647595c52da86265aad508c8966923559706db76fee20d539"
 
 [[files]]
 file = "config/chunksmith/tasks/minecraft/overworld.properties"
-hash = "8747b361b8ef391fd8802b19742e2c349c66fef8da132247db1d942678d0ca0d"
+hash = "f9e2ce1b727028951a6be4fd7a8c4bb4d7f917437442244413540e7ce551d1d7"
 
 [[files]]
 file = "config/clutternomore/client.toml"
@@ -1136,7 +1144,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "171d3c180cdc4d181a9db9008c5cd42ecfbf60dab918cfb41964424066dc3fff"
+hash = "c54d70e0c3297d55298a4abd2fee6e787b1172e5c9af5f8f841a6b44bbb57364"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -1301,7 +1309,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "4427fa9b4e321b05e1c3252d6e0cedf2c8017cfa67dadcca0a3e4d9c11c4d141"
+hash = "0af8d94e16ec34445c4321c6aa2a27f98b65b681adc9166615839c39e3844231"
 preserve = true
 
 [[files]]
@@ -1924,7 +1932,7 @@ hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "9e31c661f8510b050212205cd1f8d2eab27b37c1571cadb347a3379ebf24d5cb"
+hash = "eda1e0489d19e4940ffd5526c5021bb1a4e18f95235af460be1dd4642f506a89"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -2152,6 +2160,10 @@ file = "kubejs/server_scripts/removedItems.js"
 hash = "8533f121650875a0ef2b21b73210994278e7846c1c1ce2438e6d8bd0d2142edf"
 
 [[files]]
+file = "kubejs/server_scripts/treasure_enchantments.js"
+hash = "2cf4171556e88e36e7e2d497535d02f5eeb9d26c3dee66e1a7a606a78b14f5a6"
+
+[[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
@@ -2208,6 +2220,16 @@ metafile = true
 [[files]]
 file = "mods/artifice-create-recipes.pw.toml"
 hash = "ee5f50773d33fa5a40c5c91223aead0b2fef3a8c2923b9e4545c443b772d0622"
+metafile = true
+
+[[files]]
+file = "mods/ascendant-arcana.pw.toml"
+hash = "6a779edb3f25da701e4615f916a10b2818258e2d0e42b8d760ea16efe99cab70"
+metafile = true
+
+[[files]]
+file = "mods/ascendant-compatibility.pw.toml"
+hash = "8c7dac1c201e5b62750175909c21c9c15ea4c67b1699e26752796a94a0285c7d"
 metafile = true
 
 [[files]]
@@ -2613,16 +2635,6 @@ metafile = true
 [[files]]
 file = "mods/emi.pw.toml"
 hash = "491307f3aebee19f167388ded2a6343a03a40c275872f9950cbe4125a9ddf086"
-metafile = true
-
-[[files]]
-file = "mods/enchanting-overhauled.pw.toml"
-hash = "34509a35b376285a5e6c235e95bf95279f801bcc9af19bdeefec421ae8f2a018"
-metafile = true
-
-[[files]]
-file = "mods/enchantment-core.pw.toml"
-hash = "ea7329fde06ee09c432546c258efc31847ceafbec2860a7c1e5b8c4e1ceace3d"
 metafile = true
 
 [[files]]

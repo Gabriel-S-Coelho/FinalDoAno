@@ -25,7 +25,7 @@
   "lodBackgroundSend": true,
   "lodBackchannelPort": 0,
   "lodIndexBudgetMb": 2048,
-  "worldEnterPregen": true,
+  "worldEnterPregen": false,
   "worldEnterLod": "auto",
   "worldEnterPregenRadius": 4096,
   "worldEnterLodHorizon": 0,

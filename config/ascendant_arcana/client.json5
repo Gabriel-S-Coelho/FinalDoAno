@@ -1,0 +1,4 @@
+{
+	// Hiding the XP bar can sometimes cause issues with other mods that modify the HUD, this mitigates those issues.
+	"hide_xp_bar": false
+}
