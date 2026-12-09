@@ -1,0 +1,86 @@
+	[client.enchant_screen]
+		# Determines the name coloring mode by theme in the Enchanting Altar.
+		# Default: ENCHANTMENT
+		theme_coloring = "ENCHANTMENT"
+		# Whether the enchanting table buttons should be plain or textured.
+		# Default: false
+		use_plain_background = false
+		# Determines where custom coloring and formatting rules are applied in the Enchanting Altar.
+		# Default: ALL
+		format_application_mode = "ALL"
+		# Whether scaling enchantments should show their level numeral at level 1 in the Enchanting Altar.
+		# Default: false
+		show_first_level = false
+		# Determines the level coloring mode by level in the Enchanting Altar.
+		# Default: ENCHANTMENT
+		level_coloring = "ENCHANTMENT"
+
+	[client.tooltip_formatting]
+		# Determines the name coloring mode by theme.
+		# Default: ENCHANTMENT
+		theme_coloring = "ENCHANTMENT"
+		# Switch controlling the enchantment description.
+		# Default: true
+		enable_description = true
+		# The color of Enchantment Component Headers.
+		# Default: -171
+		# Range: #00000000 to #FFFFFFFF
+		header_color = "#FFFFFF55"
+		# The character length to wrap enchantment descriptions at in tooltips.
+		# Default: 40
+		# Range: 10 to 100
+		description_max_line_width = 40
+		# The indentation depth for enchantment descriptions.
+		# Default: 2
+		# Range: 0 to 10
+		description_indentation_depth = 2
+		# Determines which Enchantment Component Headers to display.
+		# Default: ALL
+		enchantment_header_mode = "ALL"
+		# Whether scaling enchantments should show their level numeral at level 1.
+		# Default: false
+		show_first_level = false
+		# Controls the color of the description.
+		# Default: -5592406
+		# Range: #00000000 to #FFFFFFFF
+		description_color = "#FFAAAAAA"
+		# Determines the level coloring mode by level.
+		# Default: ENCHANTMENT
+		level_coloring = "ENCHANTMENT"
+
+	[client.arcane_naming]
+		# Whether arcane items and flying book entities display their Magic School as a name suffix (e.g., "of Obliteration").
+		# Default: true
+		enable_school_name_suffix = true
+		# Whether arcane items and flying book entities display their Enchantment Theme as a name prefix (e.g., "Arcane", "Alpine").
+		# Default: true
+		enable_theme_name_prefix = true
+		# Whether unassigned (Aberrant) arcane items and flying book entities display the "Aberrant" name prefix.
+		# Default: true
+		enable_aberrant_name_prefix = true
+
+	[client.scribe_screen]
+		# Determines the name coloring mode by theme in the Scribe Menu.
+		# Default: ENCHANTMENT
+		theme_coloring = "ENCHANTMENT"
+		# The color of the progress bar shown during a failed scribe display.
+		# Default: 16729156
+		# Range: #000000 to #FFFFFF
+		scribe_failure_progress_color = "#FF4444"
+		# The ARGB color value for the borders of unrevealed cells on the Scribe grid.
+		# Default: 540943891
+		# Range: #00000000 to #FFFFFFFF
+		unrevealed_color = "#203E2613"
+		# Determines where custom coloring and formatting rules are applied in the Scribe Menu.
+		# Default: ALL
+		format_application_mode = "ALL"
+		# Whether scaling enchantments should show their level numeral at level 1 in the Scribe Menu.
+		# Default: false
+		show_first_level = false
+		# The ARGB color value for the background of revealed cells on the Scribe grid.
+		# Default: 16777215
+		# Range: #00000000 to #FFFFFFFF
+		revealed_color = "#00FFFFFF"
+		# Determines the level coloring mode by level in the Scribe Menu.
+		# Default: ENCHANTMENT
+		level_coloring = "ENCHANTMENT"

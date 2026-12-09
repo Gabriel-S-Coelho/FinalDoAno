@@ -1,0 +1,363 @@
+	[enchantment.tooltip_modification]
+		# The priority level of the Tooltip Formatter. Higher is earlier.
+		# Default: 0
+		# Range: -2147483648 to 2147483647
+		formatter_priority = 0
+		# Determines the component type to hide curses on.
+		# Default: APPLIED
+		curse_concealment_mode = "APPLIED"
+		# Whether the Tooltip Formatter of Enchanting Overhauled should be enabled.
+		# Default: true
+		enable = false
+		# Determines the level at which enchantment sources should be obfuscated.
+		# Default: UNTAGGED
+		obfuscation_level = "NONE"
+
+	[enchantment.override]
+		# The global upper bound for the maximum cost of any enchantment.
+		# Default: 2147483647
+		# Range: 0 to 2147483647
+		max_cost = 2147483647
+		# The maximum level an enchantment can be *naturally* obtained at.
+		# Default: 3
+		# Range: 1 to 3999
+		max_level = 3
+		# The maximum amount of enchantments an Item can entertain.
+		# Default: 3
+		# Range: 1 to 2147483647
+		max_enchantment_amount = 3
+		# The amount of enchantments randomly generated Enchanted Tomes have. Bound by max_enchantment_amount.
+		# Default: 3
+		# Range: 1 to 2147483647
+		tome_enchantment_amount = 3
+		# The global lower bound for the minimum cost of any enchantment.
+		# Default: 0
+		# Range: 0 to 2147483647
+		min_cost = 0
+		# Whether Enchanted Tomes can contain enchantments of a higher level than *naturally* possible.
+		# Default: true
+		tomes_have_greater_enchantments = true
+		# Whether the max level of scalable enchantments should be overridden by the "max_level" value.
+		# Default: false
+		normalize_max_level = false
+		# Whether cursed enchantments count toward the "max_enchantment_amount" limit on an item.
+		# Default: false
+		curses_count_toward_max_enchantment_amount = false
+
+	[global.trade]
+		# The high-demand cost markup of Enchanted Tome trades.
+		# Default: 0.0
+		# Range: 0.0 to 1.0
+		enchanted_tome_trade_demand_markup = 0.0
+		# The lower bound for calculating the base cost of Enchanted Tome trades.
+		# Default: 64
+		# Range: 1 to 64
+		enchanted_tome_trade_min_cost_modifier = 64
+		# The amount of xp gained per Librarian profession level at which an Enchanted Page trade is offered.
+		# Default: [2,2,2,2,2]
+		enchanted_page_trade_xp = [2, 2, 2, 2, 2]
+		# The profession levels at which Librarians may trade Enchanted Tomes.
+		# Default: [5]
+		enchanted_tome_trade_levels = [5]
+		# The high-demand cost markup of Enchanted Page trades.
+		# Default: 0.05
+		# Range: 0.0 to 1.0
+		enchanted_page_trade_demand_markup = 0.05
+		# The amount of xp gained per Librarian profession level at which an Enchanted Tome trade is offered.
+		# Default: [0,0,0,0,0]
+		enchanted_tome_trade_xp = [0, 0, 0, 0, 0]
+		# Whether Enchanted Tome trades should cost a secondary item.
+		# Default: true
+		enable_enchanted_page_trade_secondary_cost = true
+		# The lower bound for calculating the base cost of Enchanted Page trades.
+		# Default: 1
+		# Range: 1 to 64
+		enchanted_page_trade_min_cost_modifier = 1
+		# Whether Enchanted Book trades should be removed at certain Librarian profession levels or not.
+		# Default: true
+		disable_enchanted_book_trades = true
+		# The amount of times an enchanted tome can be purchased until the Librarian is out of stock.
+		# Default: 1
+		# Range: 1 to 2147483647
+		enchanted_tome_trade_amount = 1
+		# Whether Librarians can trade Enchanted Pages or not.
+		# Default: true
+		enable_enchanted_page_trades = true
+		# The upper bound for calculating the base cost of Enchanted Tome trades.
+		# Default: 64
+		# Range: 1 to 64
+		enchanted_tome_trade_max_cost_modifier = 64
+		# The amount of times an enchanted tome can be purchased until the Librarian is out of stock.
+		# Default: 12
+		# Range: 1 to 2147483647
+		enchanted_page_trade_amount = 12
+		# The profession levels at which Librarians may not trade Enchanted Books.
+		# Default: [1]
+		enchanted_book_trade_disable_levels = [1]
+		# The secondary item required for purchasing an Enchanted Tome trade.
+		# Default: minecraft:book
+		enchanted_tome_trade_secondary_cost = "minecraft:book"
+		# Whether Enchanted Tome trades should cost a secondary item.
+		# Default: false
+		enable_enchanted_tome_trade_secondary_cost = false
+		# The profession levels at which Librarians may trade Enchanted Pages.
+		# Default: [1,2]
+		enchanted_page_trade_levels = [1, 2]
+		# The secondary item required for purchasing an Enchanted Tome trade.
+		# Default: minecraft:paper
+		enchanted_page_trade_secondary_cost = "minecraft:paper"
+		# Whether Librarians are allowed to restock their Enchanted Page trades.
+		# Default: false
+		allow_enchanted_page_restock = false
+		# Whether Librarians may trade Enchanted Tomes or not.
+		# Default: true
+		enable_enchanted_tome_trades = true
+		# Whether Librarians are allowed to restock their Enchanted Tome trade.
+		# Default: false
+		allow_enchanted_tome_restock = false
+		# The upper bound for calculating the base cost of Enchanted Page trades.
+		# Default: 12
+		# Range: 1 to 64
+		enchanted_page_trade_max_cost_modifier = 12
+
+	[global.lectern]
+		# Which variant of the Scribe minigame to play.
+		# Default: SUPERPOSITION
+		scribe_minigame_variant = "SUPERPOSITION"
+		# The amount of XP points awarded per mine upon winning the Scribe minigame.
+		# Default: 1
+		# Range: 0 to 1000
+		scribe_xp_reward_scalar = 1
+		# Determines at which enchantment amount an Enchanted Book is converted into an Enchanted Tome when successfully appending an new enchantment.
+		# Default: CAP
+		tome_conversion_append_condition = "CAP"
+		# Controls when enchantment sources are processed during the Scribe minigame.
+		# Default: UNTAGGED
+		abortion_refund_policy = "UNTAGGED"
+		# Whether the Lapis Lazuli is refunded if the player aborts the Scribe minigame (i.e. processed at the end).
+		# Default: false
+		refund_enchant_fuel = false
+		# How many seconds the failed grid is displayed before resetting (if Arcane Retribution is disabled).
+		# Default: 10
+		# Range: 1 to 60
+		scribe_failure_display_time = 10
+		# Whether loosing a game of Scribe should be punished with a violent explosion or not.
+		# Default: true
+		lethal_scribing = false
+		# Determines at which enchantment level an Enchanted Book is converted into an Enchanted Tome when successfully upgrading an applied enchantment.
+		# Default: OVERLEVELED
+		tome_conversion_upgrade_condition = "OVERLEVELED"
+		# The multiplier for how many mines are added per enchantment level on the target.
+		# Default: 3
+		# Range: 1 to 10
+		scribe_mine_scalar = 3
+		# Sets the enchantment level at which an Enchanted Book is converted into an Enchanted Tome when successfully upgrading an applied enchantment. Only active if "tome_conversion_upgrade_condition" is set to CUSTOM.
+		# Default: 3
+		# Range: 2 to 2147483647
+		custom_tome_conversion_upgrade_level = 3
+		# Sets the amount of enchantments at which an Enchanted Book is converted into an Enchanted Tome when successfully appending a new enchantment. Only active if "tome_conversion_append_condition" is set to CUSTOM.
+		# Default: 3
+		# Range: 2 to 2147483647
+		custom_tome_conversion_append_amount = 3
+		# The multiplier for the lapis cost based on the number of mines. If 0, the cost is a constant 1.
+		# Default: 1.0
+		# Range: 0.0 to 1.0
+		scribe_fuel_cost_scalar = 1.0
+
+	[global.resource]
+		# Defines the activation behavior of the built-in Enchanting Altar pack.
+		# Default: ACTIVE
+		enchanting_altar_pack_inclusion_type = "ACTIVE"
+		# Defines the activation behavior of the built-in Enchanted Tome Loot Injection pack.
+		# Default: ACTIVE
+		enchanted_tome_loot_injection_pack_inclusion_type = "ACTIVE"
+		# Defines the activation behavior of the built-in AI Spells pack.
+		# Default: ACTIVE
+		ai_spells_pack_inclusion_type = "ACTIVE"
+		# Defines the activation behavior of the built-in Scribe's Rise pack.
+		# Default: ACTIVE
+		scribes_rise_pack_inclusion_type = "ACTIVE"
+		# Defines the activation behavior of the built-in Adapted Default Enchantments pack.
+		# Default: ACTIVE
+		adapted_default_enchantments_pack_inclusion_type = "ACTIVE"
+		# Defines the activation behavior of the built-in Enchantable Golden Apples pack.
+		# Default: OPTIONAL
+		enchantable_golden_apples_pack_inclusion_type = "OPTIONAL"
+		# Defines the activation behavior of the built-in Enchanted Library pack.
+		# Default: ACTIVE
+		enchanted_library_pack_inclusion_type = "ACTIVE"
+		# Defines the activation behavior of the built-in Default Enchantment Schools pack.
+		# Default: ACTIVE
+		default_enchantment_school_pack_inclusion_type = "ACTIVE"
+		# Defines the activation behavior of the built-in Default Enchantment Themes pack.
+		# Default: ACTIVE
+		default_enchantment_themes_pack_inclusion_type = "ACTIVE"
+		# Defines the activation behavior of the built-in Enchanted Page Loot Injection pack.
+		# Default: ACTIVE
+		enchanted_page_loot_injection_pack_inclusion_type = "ACTIVE"
+		# Defines the activation behavior of the built-in Scribe Menu pack.
+		# Default: ACTIVE
+		scribe_menu_pack_inclusion_type = "ACTIVE"
+		# Defines the activation behavior of the built-in Configurable Adapted Default Enchantments pack.
+		# Default: OPTIONAL
+		configurable_adapted_default_enchantments_pack_inclusion_type = "OPTIONAL"
+		# Defines the activation behavior of the built-in Enchantable Potions pack.
+		# Default: OPTIONAL
+		enchantable_potions_pack_inclusion_type = "OPTIONAL"
+
+	[global.anvil]
+		# Whether items can be enchanted using the anvil
+		# Default: false
+		enchanting = false
+		# The xp cost limit at which using the anvil becomes "Too Expensive!".
+		# Default: 40
+		# Range: 0 to 2147483647
+		max_xp_cost = 40
+		# The maximum repair item cost for an item.
+		# Default: 4
+		# Range: 1 to 64
+		max_item_repair_cost = 4
+		# Chance for the anvil to take damage on use.
+		# Default: 0.12
+		# Range: 0.0 to 1.0
+		anvil_break_chance = 0.12
+		# Whether using the anvil costs any xp.
+		# Default: false
+		xp_cost = false
+		# Durability bonus (as percentage) added when combining damaged items.
+		# Default: 12
+		# Range: 0 to 100
+		item_repair_bonus = 12
+
+	[global.enchanting_table]
+		# Whether activating the enchanting altar should be spectacular or mundane.
+		# Default: true
+		activation_effects = true
+		# Whether the default enchanting table can be mined or instead drops its tome.
+		# Default: false
+		mineable_enchanting_table = false
+		# Whether or not trying to activate the altar with a book causes a violent explosion.
+		# Default: true
+		arcane_retribution = true
+
+	[global.school_validation]
+		# Whether operators and the server console are warned about unassigned (Aberrant) enchantments on startup, reload, and login.
+		# Default: true
+		enable_aberrant_enchantment_warning = true
+
+	[global.enchant_menu]
+		# Defines the resolution behavior when a source item possesses a higher enchantment level than the target item.
+		# Default: TRANSFER
+		upgrade_priority_type = "TRANSFER"
+		# The maximum enchanting power the Enchanting Altar can utilize for slot generation and XP discounts.
+		# Default: 50
+		# Range: 1 to 2147483647
+		max_enchanting_power = 50
+		# Defines the level requirement of the source item when upgrading enchantments at the Enchanting Altar.
+		# Default: EQUAL
+		upgrade_source_type = "EQUAL"
+		# Defines how available enchanting power is halved across multiple enchantment slots (NONE, PER_TABLE_ROLL, PER_SLOT).
+		# Default: PER_SLOT
+		enchant_power_halving_type = "PER_SLOT"
+		# How many enchantments are skipped when pressing the navigation buttons.
+		# Default: 3
+		# Range: 1 to 2147483647
+		scroll_step_size = 3
+
+	[global.experience]
+		# Whether the player xp level should have a defined maximum or be unbound.
+		# Default: true
+		cap_max_xp_level = true
+		# Maximum player level.
+		# Default: 474
+		# Range: 0 to 2147483647
+		xp_max_level = 474
+		# Whether the XP requirement formula changes are applied or not.
+		# Default: true
+		enable_xp_and_level_modifications = true
+		# Initial XP requirement value (Y-offset).
+		# Default: 2
+		# Range: 1 to 2147483647
+		xp_growth_initial_value = 2
+		# Size of XP level brackets for growth calculation.
+		# Default: 2
+		# Range: 1 to 2147483647
+		xp_level_bracket_size = 2
+		# XP requirement growth factor.
+		# Default: 1
+		# Range: 0 to 2147483647
+		xp_growth_factor = 1
+
+	[global.entity]
+		# The Armor Toughness value of Enchanted Tome Entities.
+		# Default: 0.0
+		# Range: 0.0 to 1.7976931348623157E308
+		enchanted_tome_armor_toughness = 0.0
+		# The Movement Speed value of Enchanted Tome Entities.
+		# Default: 0.25
+		# Range: 0.0 to 1.7976931348623157E308
+		enchanted_tome_movement_speed = 0.25
+		# The Follow Range value of Enchanted Tome Entities.
+		# Default: 32.0
+		# Range: 0.0 to 1.7976931348623157E308
+		enchanted_tome_follow_range = 32.0
+		# Causes Enchanted Tome and Enchanted Book Entities to evaluate the area around their current target for collateral entities
+		#Enable this if your custom AI Spell data does not filter for #enchanting_overhauled:enchanted_tome_avoid_collateral.
+		# Default: false
+		enable_spell_area_clearance_checks = false
+		# The Weakness Potion Effect level when an Enchanted Tome or Enchanted Book Entity casts a supportive spell on a hostile target.
+		# Default: 1
+		# Range: 0 to 255
+		weakness_cast_level = 1
+		# The amount of Absorption HP an Enchanted Tome or Enchanted Book Entity gains when casting a defensive spell.
+		# Default: 4
+		# Range: 0 to 2147483647
+		defensive_absorption_amount = 4
+		# The default Armor Toughness value of Enchanted Book Entities.
+		# Default: 0.0
+		# Range: 0.0 to 1.7976931348623157E308
+		enchanted_book_armor_toughness = 0.0
+		# The Resistance Potion Effect level when an Enchanted Tome or Enchanted Book Entity casts a supportive spell on an ally.
+		# Default: 0
+		# Range: 0 to 4
+		resistance_cast_level = 0
+		# The Resistance Potion Effect duration in ticks when an Enchanted Tome or Enchanted Book Entity casts a supportive spell on an ally.
+		# Default: 600
+		# Range: 0 to 2147483647
+		resistance_cast_duration_ticks = 600
+		# The Armor value of Enchanted Tome Entities.
+		# Default: 12.0
+		# Range: 0.0 to 1.7976931348623157E308
+		enchanted_tome_armor = 12.0
+		# The Follow Range value of Enchanted Book Entities.
+		# Default: 32.0
+		# Range: 0.0 to 1.7976931348623157E308
+		enchanted_book_follow_range = 32.0
+		# The default HP value of Enchanted Book Entities.
+		# Default: 20.0
+		# Range: 1.0 to 1.7976931348623157E308
+		enchanted_book_hp = 20.0
+		# The Weakness Potion Effect duration in ticks when an Enchanted Tome or Enchanted Book Entity casts a supportive spell on a hostile target.
+		# Default: 600
+		# Range: 0 to 2147483647
+		weakness_cast_duration_ticks = 600
+		# The Movement Speed value of Enchanted Book Entities.
+		# Default: 0.25
+		# Range: 0.0 to 1.7976931348623157E308
+		enchanted_book_movement_speed = 0.25
+		# The Flight Speed value of Enchanted Tome Entities.
+		# Default: 0.5
+		# Range: 0.0 to 1.7976931348623157E308
+		enchanted_tome_flying_speed = 0.5
+		# The default Armor value of Enchanted Book Entities.
+		# Default: 4.0
+		# Range: 0.0 to 1.7976931348623157E308
+		enchanted_book_armor = 4.0
+		# The Flight Speed value of Enchanted Book Entities.
+		# Default: 0.5
+		# Range: 0.0 to 1.7976931348623157E308
+		enchanted_book_flying_speed = 0.5
+		# The HP value of Enchanted Tome Entities.
+		# Default: 40.0
+		# Range: 1.0 to 1.7976931348623157E308
+		enchanted_tome_hp = 40.0

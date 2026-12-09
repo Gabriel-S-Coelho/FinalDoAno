@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "ars_elemental:mirror_shield", "required": false }
+  ]
+}

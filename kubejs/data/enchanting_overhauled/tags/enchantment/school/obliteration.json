@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "farmersdelight:backstabbing", "required": false },
+    { "id": "betterarcheology:penetrating_strike", "required": false },
+    { "id": "nova_structures:illagers_bane", "required": false },
+    { "id": "nova_structures:wither_coated", "required": false }
+  ]
+}

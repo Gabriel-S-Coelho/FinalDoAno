@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "galosphere:enfeeble", "required": false },
+    { "id": "supplementaries:stasis", "required": false },
+    { "id": "nova_structures:boss_behaviour", "required": false },
+    { "id": "nova_structures:shulker_boss", "required": false },
+    { "id": "nova_structures:shulker_miniboss", "required": false }
+  ]
+}

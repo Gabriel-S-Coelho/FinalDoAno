@@ -1,0 +1,19 @@
+filename = 'chunksmith-5.0.0+1.21.1-neoforge.jar'
+name = 'Chunksmith'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '5.0.0+1.21.1-neoforge'
+
+[download]
+hash = 'fc3ca33be459226b00d72caecdda963e8aea78ad48952887f3f45277ff407328562cbd636a7f56d24259a9508a439e3cc536970923cf02c67d39c362275151bd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4BeAEBIb/versions/B2kkvaOb/chunksmith-5.0.0%2B1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = '4BeAEBIb'
+version = 'B2kkvaOb'

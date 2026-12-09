@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "minecraft:lunge", "required": false },
+    { "id": "betterarcheology:soaring_winds", "required": false },
+    { "id": "supplementaries:carousel", "required": false }
+  ]
+}

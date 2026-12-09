@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "ars_nouveau:reactive", "required": false },
+    { "id": "ars_nouveau:mana_boost", "required": false },
+    { "id": "galosphere:rupture", "required": false },
+    { "id": "nova_structures:ghasted", "required": false }
+  ]
+}

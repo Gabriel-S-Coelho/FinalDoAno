@@ -1,0 +1,10 @@
+	[client_settings.accessibility]
+		# Specifies the default visualization color for generated data links.
+		# Default: 65535
+		# Range: #000000 to #FFFFFF
+		data_gen_link_color = "#00FFFF"
+
+	[client_settings.alert]
+		# Specifies whether to show a /reload alert for leaving the config screen after editing a LEVEL scoped config.
+		# Default: true
+		show_reload_alert = true

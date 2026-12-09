@@ -1,0 +1,43 @@
+	[general.enchanting]
+		# The base enchantability value assigned to items with a base enchantability of '0'. Set to '0' when disabled. Higher values yield better enchantments at lower levels.
+		# Default: 0
+		# Range: 0 to 255
+		base_enchantability = 0
+
+	[general.explosion]
+		# Whether explosions occurring inside of blocks, should behave as if they were not inside a block.
+		# Default: false
+		enhance_block_explosion = false
+
+	[general.data]
+		# Defines the activation behavior of the built-in Configurable Default Enchantments pack. Valid values: OPTIONAL, ACTIVE, REQUIRED.
+		# Default: OPTIONAL
+		configurable_enchantment_resource_pack_activation_type = "OPTIONAL"
+
+	[general.data_transformer]
+		# List of JSON node keys to exclude from dynamic data transformation.
+		# Default: []
+		structural_exclusions = []
+		# List of effect type identifiers to exclude from dynamic data transformation.
+		# Default: []
+		type_exclusions = []
+
+	[general.tooltip]
+		# Whether the tooltip changes should be enabled.
+		# Default: true
+		formatting = true
+
+	[general.spell_field]
+		# Blocks that block-based spell field effects are prohibited from modifying.
+		# Default: ["minecraft:end_portal","minecraft:end_portal_frame","minecraft:bedrock","minecraft:command_block","minecraft:chain_command_block","minecraft:repeating_command_block","minecraft:structure_block","minecraft:structure_void","minecraft:barrier","minecraft:light"]
+		block_blacklist = ["minecraft:end_portal", "minecraft:end_portal_frame", "minecraft:bedrock", "minecraft:command_block", "minecraft:chain_command_block", "minecraft:repeating_command_block", "minecraft:structure_block", "minecraft:structure_void", "minecraft:barrier", "minecraft:light"]
+
+	[general.combat_rules]
+		# The value used to calculate damage reduction. Will be greater than the Numerator and there is nothing you can do about it.
+		# Default: 25.0
+		# Range: 1.0 to 32768.0
+		protection_denominator = 25.0
+		# The maximum effective points you can get from enchantments.
+		# Default: 20.0
+		# Range: 1.0 to 32768.0
+		protection_numerator = 20.0

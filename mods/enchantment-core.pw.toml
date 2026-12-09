@@ -1,0 +1,23 @@
+filename = 'enchantment-core-1.1.1+1.21-neoforge.jar'
+name = 'Enchantment Core'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.1+1.21-neoforge'
+
+[download]
+hash = 'b72e09f79a16fd03ff1e1d2bf50785ed275de9b0c3f4df7792e7a629d7b3d6fa5c4812433e42a22c1c3d2a2f14b94a66eff4828aa739fe2acabfd47ee81eb4ac'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/kuxFZn02/versions/nggKOLJv/enchantment-core-1.1.1%2B1.21-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'kuxFZn02'
+version = 'nggKOLJv'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9sKFMO62'
+type = 'REQUIRED'
+version = 'Mz5siXzg'

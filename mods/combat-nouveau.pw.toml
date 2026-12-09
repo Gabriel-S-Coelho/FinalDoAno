@@ -1,0 +1,26 @@
+filename = 'CombatNouveau-v21.1.2-1.21.1-NeoForge.jar'
+name = 'Combat Nouveau'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'v21.1.2-1.21.1-NeoForge'
+
+[download]
+hash = '288b11a3863a43a66255bbf27a92802ad75857b8d3d031d145741350afcec1409346517dc3e85f6e91b973842e134778d463cf8d2d7e347000373e9128b66a86'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Iv3kcKZn/versions/us081FGF/CombatNouveau-v21.1.2-1.21.1-NeoForge.jar'
+
+[update.modrinth]
+mod-id = 'Iv3kcKZn'
+version = 'us081FGF'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QAGBst4M'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '5WeWGLoJ'
+type = 'OPTIONAL'

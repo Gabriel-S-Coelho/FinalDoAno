@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "galosphere:sifting", "required": false },
+    { "id": "supplementaries:whimsy", "required": false }
+  ]
+}

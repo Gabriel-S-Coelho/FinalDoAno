@@ -1,0 +1,19 @@
+filename = 'config-overhauled-1.0.3+1.21-neoforge.jar'
+name = 'Config Overhauled'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.3+1.21-neoforge'
+
+[download]
+hash = 'ebc44e449a036458ac32297de8fe9073fc81037a5636b19eccfcd614f07d765399a8b300e509de542c1968e541fe4937acef5d4654825ffbc5e62e14e8ebc511'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9sKFMO62/versions/DafAwMSb/config-overhauled-1.0.3%2B1.21-neoforge.jar'
+
+[update.modrinth]
+mod-id = '9sKFMO62'
+version = 'DafAwMSb'

@@ -1,0 +1,28 @@
+filename = 'enchanting-overhauled-3.0.2+1.21-neoforge.jar'
+name = 'Enchanting Overhauled'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.0.2+1.21-neoforge'
+
+[download]
+hash = 'a5375524ccdb35267303bb840c4fbf8438633ec2d9e6dfcb3b232430f83173655a64769286710af28a5c5b05f19c2b24027948d44413633f5a4b4cd94672fa25'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/OaWXrTNN/versions/JwkGS1Ep/enchanting-overhauled-3.0.2%2B1.21-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'OaWXrTNN'
+version = 'JwkGS1Ep'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'kuxFZn02'
+type = 'REQUIRED'
+version = 'nggKOLJv'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9sKFMO62'
+type = 'REQUIRED'
+version = 'Mz5siXzg'

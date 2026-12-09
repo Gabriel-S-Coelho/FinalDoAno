@@ -56,10 +56,6 @@
 	#Makes tipped arrows show their colors when loaded with a crossbow
 	crossbows_colors = true
 
-[buckets]
-	#Makes Axolotl buckets show the color of the axolotl inside
-	axolotl_variants = true
-
 [tripwire_hook]
 	#Makes hooks render faster using a block model instead of tile renderer. Cost is that animated and enchanted items will appear static
 	fast_hooks = false

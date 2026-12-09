@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "ars_elemental:soulbound", "required": false },
+    { "id": "ars_nouveau:mana_regen", "required": false },
+    { "id": "create:capacity", "required": false },
+    { "id": "create:potato_recovery", "required": false },
+    { "id": "galosphere:sustain", "required": false },
+    { "id": "nova_structures:photosynthesis", "required": false }
+  ]
+}

@@ -67,6 +67,9 @@
     "entity": true,
     "entity_variant": true
   },
+  "quark": {
+    "oretoise_eating_cooldown": true
+  },
   "supplementaries": {
     "hat_stand": true
   },
@@ -83,10 +86,6 @@
   },
   "corpse": {
     "corpse": true
-  },
-  "item_descriptions": {
-    "block_descriptions": true,
-    "entity_descriptions": true
   },
   "balm": {
     "jade": true

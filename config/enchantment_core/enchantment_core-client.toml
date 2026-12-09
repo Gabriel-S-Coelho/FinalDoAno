@@ -1,0 +1,67 @@
+	[debug.renderer]
+		# The color of the volume bounding boxes (ARGB).
+		# Default: -256
+		# Range: #00000000 to #FFFFFFFF
+		bounding_box_color = "#FFFFFF00"
+		# The color of the directional vector arrowheads.
+		# Default: -256
+		# Range: #00000000 to #FFFFFFFF
+		vector_tip_color = "#FFFFFF00"
+		# The color of the X-axis (Right/Left) on the origin crosshair.
+		# Default: 16711680
+		# Range: #000000 to #FFFFFF
+		origin_x_color = "#FF0000"
+		# Whether the spell field debug renderer should be enabled when entity hitboxes are shown.
+		# Default: false
+		enable_debug_renderer = false
+		# The color of the Z-axis (Forward/Backward) on the origin crosshair.
+		# Default: 255
+		# Range: #000000 to #FFFFFF
+		origin_z_color = "#0000FF"
+		# The color of the Y-axis (Up/Down) on the origin crosshair.
+		# Default: 65280
+		# Range: #000000 to #FFFFFF
+		origin_y_color = "#00FF00"
+		# The color of the directional vector stems.
+		# Default: -1761607681
+		# Range: #00000000 to #FFFFFFFF
+		vector_stem_color = "#96FFFFFF"
+		# The color and transparency of the topology plane surfaces (ARGB).
+		# Default: 1073807359
+		# Range: #00000000 to #FFFFFFFF
+		topology_plane_color = "#4000FFFF"
+		# The duration in ticks that transient spell field debug visualizers persist on screen.
+		# Default: 60
+		# Range: 1 to 1200
+		render_retention_ticks = 60
+		# The color and transparency of the omnidirectional topology spherical wireframes (ARGB).
+		# Default: 536936447
+		# Range: #00000000 to #FFFFFFFF
+		topology_sphere_color = "#2000FFFF"
+		# The color of the topology axis direction line.
+		# Default: 16776960
+		# Range: #000000 to #FFFFFF
+		axis_line_color = "#FFFF00"
+		# The color of the volumetric grid points where the topology multiplier is strong (1.0).
+		# Default: -922812416
+		# Range: #00000000 to #FFFFFFFF
+		field_point_high_color = "#C8FF0000"
+		# The color of the volumetric grid points where the topology multiplier is weak (0.0).
+		# Default: 838926080
+		# Range: #00000000 to #FFFFFFFF
+		field_point_low_color = "#3200FF00"
+
+	[debug.tooltip]
+		# Whether the debug tooltip formatter should be applied or not. Requires client.tooltip.formatting to be true.
+		# Default: false
+		enable_debug_tooltip_formatter = false
+
+	[client.accessibility]
+		# The color of the log directory link in the orphaned values alert.
+		# Default: 5636095
+		# Range: #000000 to #FFFFFF
+		log_directory_link_color = "#55FFFF"
+		# The color of the orphaned values alert.
+		# Default: 16733525
+		# Range: #000000 to #FFFFFF
+		alert_color = "#FF5555"
