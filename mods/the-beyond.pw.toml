@@ -1,0 +1,19 @@
+filename = 'the_beyond-1.0.2.jar'
+name = 'The Beyond'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.2'
+
+[download]
+hash = 'ef56ad8a96322b142e34d7cd344c440acb7f136c83882489f9339438ccc108b642c7cf521bc07afb034f8145cc052c7336c49f3f81d7331ecad1a85b573a935e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/QFR0NFEH/versions/95uJ5nid/the_beyond-1.0.2.jar'
+
+[update.modrinth]
+mod-id = 'QFR0NFEH'
+version = '95uJ5nid'

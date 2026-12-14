@@ -165,3 +165,7 @@
 		#Draws the sliding selection in front of or behind the items. AUTO puts it behind when the selection texture has a background
 		#Allowed Values: AUTO, FOREGROUND, BACKGROUND
 		layer = "AUTO"
+
+[buckets]
+	#Makes Axolotl buckets show the color of the axolotl inside
+	axolotl_variants = true

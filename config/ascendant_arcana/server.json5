@@ -53,19 +53,6 @@
 	   the Enchanting Table you must create your own enchantment recipes for them with a datapack.
 	*/
 	"disabled_enchantments": [
-		"minecraft:protection",
-		"minecraft:sharpness",
-		"minecraft:efficiency",
-		"minecraft:quick_charge",
-		"minecraft:power",
-		"minecraft:bane_of_arthropods",
-		"minecraft:blast_protection",
-		"minecraft:projectile_protection",
-		"minecraft:fire_protection",
-		"minecraft:smite",
-		"minecraft:impaling",
-		"minecraft:mending",
-		"minecraft:unbreaking",
 		"majruszsenchantments:misanthropy",
 		"majruszsenchantments:gold_fuelled",
 		"majruszsenchantments:smelter",
@@ -84,8 +71,8 @@
 	*/
 	"base_enchantment_capacity_overrides": {
 		"minecraft:shield": 15,
-		"minecraft:enchanted_book": 12,
 		"minecraft:crossbow": 20,
+		"minecraft:enchanted_book": 12,
 		"minecraft:bow": 20,
 		"minecraft:trident": 15
 	}

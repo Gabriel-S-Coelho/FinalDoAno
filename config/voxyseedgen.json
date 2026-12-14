@@ -4,7 +4,7 @@
   "waterFeatures": true,
   "foliage": true,
   "detailByDistance": true,
-  "continuous": true,
+  "continuous": false,
   "debug": false,
   "serverGeneration": true,
   "serverSeeds": {},
@@ -14,6 +14,6 @@
   "distantReach": 1874999,
   "extendedDistance": false,
   "coarseLevels": 11,
-  "fillRadius": 256,
+  "fillRadius": 2048,
   "threads": 7
 }

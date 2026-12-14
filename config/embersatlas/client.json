@@ -17,5 +17,8 @@
   "radarMobFaces": false,
   "waypointBeams": false,
   "waypointLabels": false,
+  "pingSound": false,
+  "showLocalPings": false,
+  "pickBlockOverride": "FALSE",
   "minimapUpdateRate": 10
 }

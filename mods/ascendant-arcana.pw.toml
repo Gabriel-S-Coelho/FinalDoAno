@@ -1,32 +1,24 @@
-filename = 'ascendant_arcana-neoforge-0.14-SNAPSHOT-8.jar'
+filename = 'ascendant_arcana-neoforge-0.14-SNAPSHOT-10.jar'
 name = 'Ascendant Arcana'
 side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '0.14-SNAPSHOT-8'
+x-prismlauncher-version-number = '0.14-SNAPSHOT-10'
 
 [download]
-hash = '6bc6a5fa75584600593c67f6a8ab28fd37e3b69c2f78cb4a02e4fc94470a45ea2bf2a26c9493d645db47b44c7d5551a9278d178fb873f05c44a6e26a71622808'
+hash = '682cbca95feb17953e08816b1c619f2140504a19c76106b327131f5137eda22f1a3fc7a48973c99b4a1991c9597d7b84c6ae417e1ce2b9d8661cae7ed5794898'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/vHZpoCbE/versions/Uja8rXkl/ascendant_arcana-neoforge-0.14-SNAPSHOT-8.jar'
+url = 'https://cdn.modrinth.com/data/vHZpoCbE/versions/H4zITCKm/ascendant_arcana-neoforge-0.14-SNAPSHOT-10.jar'
 
 [update.modrinth]
 mod-id = 'vHZpoCbE'
-version = 'Uja8rXkl'
+version = 'H4zITCKm'
 
 [[x-prismlauncher-dependencies]]
-addonId = '9s6osm5g'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'bRAPbNyF'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'fRiHVvU7'
+addonId = 'jJthQvHv'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -34,5 +26,13 @@ addonId = 'lhGA9TYQ'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'jJthQvHv'
+addonId = '9s6osm5g'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fRiHVvU7'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'bRAPbNyF'
 type = 'OPTIONAL'

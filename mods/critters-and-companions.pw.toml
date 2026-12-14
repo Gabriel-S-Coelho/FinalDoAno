@@ -1,28 +1,28 @@
-filename = 'crittersandcompanions-neoforge-1.21.1-2.7.0.jar'
+filename = 'crittersandcompanions-neoforge-1.21.1-2.7.1.jar'
 name = 'Critters and Companions'
 side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '2.7.0'
+x-prismlauncher-version-number = '2.7.1'
 
 [download]
-hash = 'f93bb48b07122d1c93cd931169752814c46f2ed964da987ab5ce654e8f70242c57265c3853bbb357f5fd95c412e775bf7b9a2abeb2a2a0858eae95c8d8ba451d'
+hash = '2b1d0ef25172f06d17fcd960da555496253b0086f539cfe40e1560b4932ba918fb9a3da2a017f63a93033f9290cef064801def85359aa4ed7b5277dff76fd3e3'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/Yd4wb5wZ/versions/aeDUpTJS/crittersandcompanions-neoforge-1.21.1-2.7.0.jar'
+url = 'https://cdn.modrinth.com/data/Yd4wb5wZ/versions/zEJAY7PW/crittersandcompanions-neoforge-1.21.1-2.7.1.jar'
 
 [update.modrinth]
 mod-id = 'Yd4wb5wZ'
-version = 'aeDUpTJS'
-
-[[x-prismlauncher-dependencies]]
-addonId = '8BmcQJ2H'
-type = 'REQUIRED'
+version = 'zEJAY7PW'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'lhGA9TYQ'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '8BmcQJ2H'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]

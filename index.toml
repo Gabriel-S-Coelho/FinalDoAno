@@ -9,10 +9,6 @@ file = "config/CoroUtil/General.toml"
 hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 
 [[files]]
-file = "config/DistantHorizons.toml"
-hash = "7a4da7c368e2ab9faf0c85155714a80b3586b2580b7838147dc597bb9c6d06e1"
-
-[[files]]
 file = "config/EndRemastered-NeoForge/Eyes/black_eye.json"
 hash = "0ce694b7842011f30705cbadc1140a105e15eabe5983dd62605d82e57fefd201"
 
@@ -81,14 +77,6 @@ file = "config/EndRemastered-NeoForge/endrem.json"
 hash = "5a8e5f5fa575402b8c9d415833a7acc1858e124729ae81fdfa305a602cb4c180"
 
 [[files]]
-file = "config/ImmersiveSnow.json"
-hash = "ecf0df30e5ba17adfe001c072eb66ee63e9e9f4f84ec78274be996aeb2e43574"
-
-[[files]]
-file = "config/ImmersiveSnowReloaded.json"
-hash = "22f0c505ec052ff05172db06fdd0c6906cbeeef34e3b07cce9400484ce135d62"
-
-[[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 preserve = true
@@ -96,10 +84,6 @@ preserve = true
 [[files]]
 file = "config/SpiderOverhaul.json"
 hash = "977d761dc879ffdf88dba4b26e50d850b7def3d55ff0ef0d1aec9247e09a875b"
-
-[[files]]
-file = "config/adrenaline.json"
-hash = "12c706d1dbb84f4d5c91e66779c5c066701ced0a8f28b7d6d8f416aafe5030d1"
 
 [[files]]
 file = "config/almanac/almanac.json5"
@@ -115,7 +99,7 @@ hash = "c98f572839ace55b0792042fa4b984311e7d876abdaccfc8a4694f5bebad766c"
 
 [[files]]
 file = "config/amendments-client.toml"
-hash = "2bde8ea1840ce963cb60193167e8b11cd6083ea1ea421c69cb6cbf6ae26c72d9"
+hash = "0815c4ed8fc7900bb5071c511abb6932d0320e22ec0bdc34e32e5db5c611c6d3"
 
 [[files]]
 file = "config/amendments-common.toml"
@@ -654,20 +638,20 @@ file = "config/ars_nouveau/rewind.toml"
 hash = "927983e00266b0b3af2d78c1d5c10e791ed052e3cd8e525cc1bdb773845e921e"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_41.cfe"
-hash = "2bc682982b5e1872d17b1ae700f0447f8628836998b534b9fa9d8e0c449ecacd"
+file = "config/ars_nouveau/search_index/_53.cfe"
+hash = "d7e3ad2acf56b02ae4747c794eb212ac37b1f6871c24c01c943cbc6a429de75a"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_41.cfs"
-hash = "068a0fc965dc0bf540c365ab7b82e8b184b513718adb3686d1faefdeb97c0890"
+file = "config/ars_nouveau/search_index/_53.cfs"
+hash = "a1cc4b296cd91e79962e3bce701e770536eb31bbedc1a46803d0ece87f844a07"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_41.si"
-hash = "c3aafc50aff640a88c92118c4ff9da9ca3ae38b25d158b4c647401c9218b2ae9"
+file = "config/ars_nouveau/search_index/_53.si"
+hash = "5f491c8e07c87e9bd8be7b50e9b26ee106e0141f81d37bda5cc0475a9bcd1731"
 
 [[files]]
-file = "config/ars_nouveau/search_index/segments_42"
-hash = "10eef3d47625fd2820b346a7e11605fbc8e0f4ac7b10e0b3db262a8b25212ac4"
+file = "config/ars_nouveau/search_index/segments_54"
+hash = "6ce696cb5c4989117b2b232f5ab43d9a91f370b1f84a40ac29a974b77a1b87b1"
 
 [[files]]
 file = "config/ars_nouveau/search_index/write.lock"
@@ -695,11 +679,11 @@ hash = "f16728589a5afea8f93a801240dc5b79d638caad7fdec90810ece0eba0932290"
 
 [[files]]
 file = "config/ascendant_arcana/server.json5"
-hash = "43391f5e5eb093ca93c4e46086e4a2f5d975500e041ce18ebff7e5e54af01b17"
+hash = "59f889deac9313546b1143abec2dd85a1966317abe0b893a4596a89b6423afcd"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "667482749612e31d62dbe3900bed9fe04962828e105c816ec41d875087613d86"
+hash = "fface7d18e0e291e115f2b070f9aaecf9ed8e0954dd0fed7b15d09bac1fe1bb1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -772,7 +756,7 @@ hash = "7441a2bea4a4cb96119fe5270d522d41bdc6583121259025c7b019d865b82563"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "324115ea3c0e0e907f4469bc8892e54ef0bd2336ae167e74a5f5330c34ec0d12"
+hash = "e3b7e8d1e854c42745ec69a390b498fe5124bcb9a1a5271bd9bae5c0dbfdc68f"
 
 [[files]]
 file = "config/cccbridge/client.toml"
@@ -804,7 +788,15 @@ hash = "869d8356c982b1a647595c52da86265aad508c8966923559706db76fee20d539"
 
 [[files]]
 file = "config/chunksmith/tasks/minecraft/overworld.properties"
-hash = "f9e2ce1b727028951a6be4fd7a8c4bb4d7f917437442244413540e7ce551d1d7"
+hash = "3bc1130544d4bffb26dc52090c71b76528ac12b296e8216482089df47d86c51e"
+
+[[files]]
+file = "config/chunksmith/tasks/minecraft/the_end.properties"
+hash = "7d94f997638a84f3a7e87fdb1c520aa373b9baefd6f2363b3724733b7da02671"
+
+[[files]]
+file = "config/chunksmith/worldgen-faults.txt"
+hash = "defb95fb5d105d9f19902127be788fa05d1d73ed717368d09736495fdf416d60"
 
 [[files]]
 file = "config/clutternomore/client.toml"
@@ -847,12 +839,1532 @@ file = "config/computercraft-server.toml"
 hash = "d4995da449d5c96d24245c7108b339b729cc088b012170b3445f7f4fc1e20b3d"
 
 [[files]]
-file = "config/config_overhauled/config_overhauled-client.toml"
-hash = "42ad2493b8e24ac3c7c091f9479da373ed76829db809b870dbf176dff08cf62e"
+file = "config/connected-paths-compiler/.connected-paths-template-manifest"
+hash = "8ae4bd7cea652602a57750660ac2793dd4423ce2fd4457127379b03c58fe6ebb"
 
 [[files]]
-file = "config/config_overhauled/config_overhauled-global.toml"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+file = "config/connected-paths-compiler/config/blocks_per_version.toml"
+hash = "49881d0dd4947449067a55a1f56ce50c6a397c3879193520d895a25342724bdb"
+
+[[files]]
+file = "config/connected-paths-compiler/config/game_versions.toml"
+hash = "03d8922182658a459a9fe8a8a88aaa027caadc783d8166702e0201984e8671b8"
+
+[[files]]
+file = "config/connected-paths-compiler/config/group_relations.toml"
+hash = "397fc119ad56b27a629a31e4e02ab436b77b308a4e60138b9735ccec1f5f7ccd"
+
+[[files]]
+file = "config/connected-paths-compiler/config/groups_def.toml"
+hash = "da24204b72d9dd204f6348d0515f559497e7a696a8bedd9a4d18a2bcae4ea9a7"
+
+[[files]]
+file = "config/connected-paths-compiler/config/packs_split.toml"
+hash = "b92b4ab73b32d8c90304bfe4b5460df75eda8101c02a64014a6a8599169fd86a"
+
+[[files]]
+file = "config/connected-paths-compiler/config/render_order.toml"
+hash = "8882e357a45d6a61a80bea4b6dc19313b7b0216c8ca46d31868b0ebd88160dc0"
+
+[[files]]
+file = "config/connected-paths-compiler/config/respackopts.toml"
+hash = "24aec9098b93da38b20f554ea6f2063ab7134b6398a9bc1077667110a77ed040"
+
+[[files]]
+file = "config/connected-paths-compiler/config/static_assets.toml"
+hash = "2bfffa262155b2047e38fb0c7e64e06b3753c2fbe674f581d40a52a04bfa1852"
+
+[[files]]
+file = "config/connected-paths-compiler/config/texture_version.toml"
+hash = "571a459c00e7cd20eab863ee80049b8594eb47c80af5763c5889670f5da430b4"
+
+[[files]]
+file = "config/connected-paths-compiler/generation_state.json"
+hash = "24cda2d98d04e8e8dd71a7cbfa9bfec598807659c11b767564bdb2b4c032cd2c"
+
+[[files]]
+file = "config/connected-paths-compiler/packs_imgs/bricks.png"
+hash = "f257f8b9c06a414c9cf3f1f4387feeae2d73a2629e6cdbd4825bd2388264bdad"
+
+[[files]]
+file = "config/connected-paths-compiler/packs_imgs/paths.png"
+hash = "69e3bb9c3e3c6eeb10f8963cda4cd3e29d58862cbda3ad709e6b31c158002915"
+
+[[files]]
+file = "config/connected-paths-compiler/packs_imgs/rocks.png"
+hash = "814207a654074834d11f77f5a6859a51b90c6cfc0f93ea5b8fc8449d140175e6"
+
+[[files]]
+file = "config/connected-paths-compiler/raw_textures/magma_e.json"
+hash = "caa4432ee5a5f454925b95ba39b36a293cdd2ff5a811528e19c4c5a655000e21"
+
+[[files]]
+file = "config/connected-paths-compiler/raw_textures/magma_e.png"
+hash = "c46011d6d4672eca674e8d0073842d5d59f980e6b39a873f3d364c71ed547b54"
+
+[[files]]
+file = "config/connected-paths-compiler/raw_textures/magma_e.png.mcmeta"
+hash = "aaf0ed9c58bc8aed21cd08c751722c0262242919da2014ec484f3ddaa96e88c5"
+
+[[files]]
+file = "config/connected-paths-compiler/static_assets/EmissiveProperties/assets/minecraft/optifine/emissive.properties"
+hash = "400c2533d1f4d94ee1d1c747e98196b4769eda86c105ef8aef32b0f3eaab722e"
+
+[[files]]
+file = "config/connected-paths-compiler/static_assets/GrassFix/assets/minecraft/blockstates/grass_block.json"
+hash = "a1b89f276b52e5855e3a11dbb0ffeed635a18cc52e6710b182411f53d055bac4"
+
+[[files]]
+file = "config/connected-paths-compiler/static_assets/GrassFix/assets/minecraft/blockstates/mycelium.json"
+hash = "daa2e888c414994d554e69b8d9dbfb45318dbb1b2907ac0d15ca527aabab1acd"
+
+[[files]]
+file = "config/connected-paths-compiler/static_assets/GrassFix/assets/minecraft/blockstates/podzol.json"
+hash = "fc7de042ff03c092549973805c33db7f21c5a048d7efda5c69c99dfdb41e1fae"
+
+[[files]]
+file = "config/connected-paths-compiler/static_assets/GrassFix/assets/minecraft/models/block/fake_grass_block_snow.json"
+hash = "049f2af59e6b60586bafb194a9a6b3348dda6baf39a6d16402eeb46a69fc4f10"
+
+[[files]]
+file = "config/connected-paths-compiler/static_assets/GrassFix/assets/minecraft/models/block/fake_mycelium_block_snow.json"
+hash = "f7691f2ecb0460c3000cfceb214cec5090e9c164a56c5a593def842dae279fd3"
+
+[[files]]
+file = "config/connected-paths-compiler/static_assets/GrassFix/assets/minecraft/models/block/fake_podzol_block_snow.json"
+hash = "e363b9b4193e0dfc85fc5f6c8b59d647775375b26a9a6bc7bd36422997a7f0cb"
+
+[[files]]
+file = "config/connected-paths-compiler/static_assets/GrassFix/assets/minecraft/textures/block/fake_grass_snow.png"
+hash = "a9ca00fc88b23dce0d8e9ee2677d17e8b760a766dfc96ab4b301112908dc88cf"
+
+[[files]]
+file = "config/connected-paths-compiler/static_assets/GrassFix/assets/minecraft/textures/block/fake_mycelium_snow.png"
+hash = "a9ca00fc88b23dce0d8e9ee2677d17e8b760a766dfc96ab4b301112908dc88cf"
+
+[[files]]
+file = "config/connected-paths-compiler/static_assets/GrassFix/assets/minecraft/textures/block/fake_podzol_snow.png"
+hash = "a9ca00fc88b23dce0d8e9ee2677d17e8b760a766dfc96ab4b301112908dc88cf"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/Animated.af"
+hash = "e40921c0bbdb500c85bc3556fbbfbc29466801cd9e7c0f8bcde550804fb8fa11"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/Textures.af"
+hash = "5ad172e263dad6a39ef1d29827b479bd1f7c25b3dbd8727a15f5584a0a2aa814"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/basalt_bricks.png"
+hash = "9bb62a7047b333b859e634e8533898ea9e36ad7a9cfcf55917bc54b6d4ef6a25"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/blue_crying_obsidian.png"
+hash = "ef2ca257556edbfe224d3d81a2f5caf06a5ab291452341a743c66f784b5c7655"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/blue_obsidian.png"
+hash = "5d256e87aedd8db0c65ae15adf15fbef58bbe6296c855a8cd4bc97da85ea4c2f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/blue_obsidian_bricks.png"
+hash = "5a4e40657d0b73bdc8a8bd642b1d836a971b2f4fdf228554e25c7526cfd79d4b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/blue_obsidian_rod_tiles.png"
+hash = "2599894e6485509ff8044b7fe53023ef67b4829a7566bc9eacdfe83646284c99"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/blue_obsidian_tile_small.png"
+hash = "8a806d5dcd3882a4dfcda587e859989838059bad9c61713d2e8f0ae3f1500e12"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/blue_weeping_obsidian.png"
+hash = "fa5c85cb458b1d8f85e1ffe55b6b82b21ea27233baf358e6a2bf082916e4c225"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/cincinnasite_tiles_small.json"
+hash = "01e5f92a7e359744bd4d5faf1b6d3ef328026f853c0aa1e816a5c7203455eda7"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/cincinnasite_tiles_small.png"
+hash = "f8750fa919259ef7a73da79431108c0a58f6821ba67475cbdd0269effea08fe2"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/jungle_grass_top.json"
+hash = "94af11a1c94242ff5295a9683cb9296b5c76a9819b8f0b79456ab676aba3b07d"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/jungle_grass_top.png"
+hash = "e926fd79a3ef047c601aff6fe1eb04a80eef69c0dfae29e3c24d40c7534a52f9"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/mushroom_grass_top.json"
+hash = "09d56fff1e41bfe7e6e1de2eda5285bb2266040ad50b6c40ff5ae3455bdf5bd4"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/mushroom_grass_top.png"
+hash = "21a1c206b8bd81aa309a056982537c79fb844aa6bd3df44e030b897197a977ce"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/nether_brick_tile_small.png"
+hash = "15fc69dc612f7e06096e7aae1240bf406f950cbba22cf267b8f9675d2cf30ffb"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/nether_moss_top.json"
+hash = "a7d357622966a1dc7375da4f75c237ccc18eeb9c39fc04956563accede28a599"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/nether_moss_top.png"
+hash = "9b4f63e4412b3adec159f13271b9605b6bedffaabb0b594f8fde57cfad720ddb"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/nether_mycelium_top.json"
+hash = "605c532d65dca3e38dfd8062cd98eacd43857b0eaca212c766d734961e72b3e5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/nether_mycelium_top.png"
+hash = "b862d473232a89656f6805673d303f73d4adb0a4b2d0cd7835b0ddf78a5690e3"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/obsidian_bricks.png"
+hash = "16aa34366a3d1b6560a25d429d3c373dce0d5c946b34661e2a6cfe2304b50f7b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/obsidian_rod_tiles.png"
+hash = "4a5da7c60a614f7f50f1859ee9ee7cefc412b94477a3bf7bb68d66e1bcad00f3"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/obsidian_tile_small.png"
+hash = "fe4c2d10542acc2ebb00e14aa3ad97c8c5ad5bb54aba0c5c1f47e4cc3e7f6077"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/sepia_mushroom_grass_top.json"
+hash = "be482c960a2f8eeeffe876855a03be4435ada977ec2b32f01b39177f8ea93ba7"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/sepia_mushroom_grass_top.png"
+hash = "8684a4653dd0b31ac8c9fcbaf41f4ac775f4a89795103e95eb0ea273c2f11ef6"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/swampland_grass.png"
+hash = "c6ff837fbc8822062097e578c02bc5b4c38290a261f705cd007824b8654c0211"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/betternether/weeping_obsidian.png"
+hash = "fe5859db94d0d362578e1a798bb0ea77f585ff3ce8fe49c969fa85fa7b3abed5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/algal_end_stone.png"
+hash = "2f2552642771de0ff2d5451746f69cedcb7913e25a0de54341a6206e11ae2e65"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/black_sand.png"
+hash = "ddf831b1a99e95826ec49e3fee8bcb9bc1d5534801f185dcb2539a756a4888e1"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/brimstone.png"
+hash = "b628c40ca2422ed6692135e925b2172bfa5728c927ee0a4b984c26bfb064fe83"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/brimstone_bricks.png"
+hash = "d8eab42adf8130d527da4aaa1e74500dc55eca6edf2d4f998c658adcebbb1af9"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/dried_salt.png"
+hash = "dd1756071799eded19c25ecf53ece84c894d5a3bfb86f927b7c45f1992a5817c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/flesh.json"
+hash = "3f0771dc56111095f1524819c0ebd456c7f524c9e40666caf98dff53097ec9cd"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/flesh.png"
+hash = "42fe0489d49f785eba4743cc65d0ba8ac4bebe804a325924dc5c4d44f5ad1a62"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/flesh.png.mcmeta"
+hash = "c0f140d7346fa257141719123651dadf1b051289c95e6752601eefd1b7e2f411"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/glowing_moss_block.png"
+hash = "08966dd05b37426383e6ad49c8c9e4302aaf0e9974d3171cddf7d230d74e758f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/mossy_black_sand_top.json"
+hash = "95a72f066ee046f14029a7fc9fe140240a52a414f5b3df2e2eb86feaa3358482"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/mossy_black_sand_top.png"
+hash = "629a0c7b05717f875dc4e84d98f25297914de40684617c62dc240bf19578b6b1"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/null_block.png"
+hash = "956af80b96a052673595d1533d8ae9222fabd08c6a1c818b8f210596eab909b3"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/orange_sand.png"
+hash = "e9754b856e008319bdd3bf0592fe4705ce35727b145ac31452189930a2deaea1"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/origin_grass_block_top.json"
+hash = "5c60bef15b504fec59b904a0635a545bdcee1e160626d69d40bcb136c22b8a3b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/origin_grass_block_top.png"
+hash = "2b67f84eedb22324648e0b3bfd15adab0b0d66381c685dfb99b692d459288e09"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/porous_flesh.png"
+hash = "88e83e5337531134e6afb151091c32ae73209564c90c9e30e905900c3d5000fb"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/porous_flesh.png.mcmeta"
+hash = "58986883ef84a5f36c067c854c1d793f1a57c67be0bdca0fe4eb1220dc1895e4"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/rose_quartz_block.png"
+hash = "17e774eba339f0aa939cb6149e57b440444f4537badd54771551104f3419c226"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/thermal_calcite.json"
+hash = "f147843d423144e739b51c7dff9158826edd49dfc25f4b5363d135c6c2f1027e"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/thermal_calcite.png"
+hash = "63304ea284285ed6076f7e70dac3fefa39aec61b9631180a5771befd66a8fa63"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/thermal_calcite_2.json"
+hash = "966ed65cc4ffcbbca7723d404ba98c94d613b50a35b9bdb674dbf53cd886d935"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/thermal_calcite_2.png"
+hash = "4511ef6c26b6c8c3c7ab96e6ae8d18fa72720718ec79a4b03454d93fbb71bf4b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/thermal_calcite_3.json"
+hash = "d87d82351d8d971a67c15a91c6ff545eae645920070781f5e15978ca02529295"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/thermal_calcite_3.png"
+hash = "7bc4699e6c4efdf18bb21da92d70793d144fee15740e6915a8c26addb66850bf"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/thermal_calcite_4.json"
+hash = "130daba288955166f00e840dccc240c74f6726f6c3a455aca5288ab3c864f919"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/thermal_calcite_4.png"
+hash = "68add29ffe42f661dedaacb3a452b7f58af8e1f02399c8b7f550ddd536bc9a3a"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/thermal_calcite_5.json"
+hash = "fadac46536355ceb07ba6b1ea946c96b9fd5e5188faccf00b7dc48d0819541fe"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/thermal_calcite_5.png"
+hash = "79d7af2d86dcffe2e3cdc405e8aaa324a0e39220c8d148d66bc8ef077d06946a"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomesoplenty/white_sand.png"
+hash = "27f4b768d9eb0898d6eca13f82a3ab4afd57a07257b81d15e612d0d0d41b3dc8"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/black_sand.png"
+hash = "1f3a8e93fef81b98c9c4da869fba2fdc6ad2eaf55b518b4662bd11b16324d76f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/blue_sand.png"
+hash = "ee851ad4633a1fea3c6ea24ebaff27b5d80b243c354fd1bf726bf61ab5326e7a"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/chiseled_dacite_bricks.png"
+hash = "858399380674f4ea5db13e87a8475080a6ad2f8a95f9f1301625d6d0fb70bbe4"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/chiseled_white_dacite_bricks.png"
+hash = "3eff5999bd6fcf0224ca8d863b7e20e7542417b1289f4c088e4f0407e25a4c03"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/cracked_dacite_bricks.png"
+hash = "88698dfd2628202b394703182e4834e3a7908d70d1ebc65fe285b6d4db015adc"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/cracked_red_rock_bricks.png"
+hash = "447926752ea345642392e7944fcc43eb9876e5df734cacc3aa89c012f90df793"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/cracked_red_sand.png"
+hash = "0562dccab03b7398cac0611afe2e302d429e7835579b93ca26ea23f2f9bb1855"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/cracked_sand.png"
+hash = "7bcaf42bd2a8136dde68c6153fb10e34b78bd7e059087887e63050b81ddfb921"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/cracked_white_dacite_bricks.png"
+hash = "0deea035c8ca0564836ffe96ce00bd9f148dc19be9903800754f84d9577f9775"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/dacite.png"
+hash = "43702a51ba21b5fede4502fbbcd91845facfe7297f8f33a4f5b8bba150d5dc03"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/dacite_bricks.png"
+hash = "f87e0464f1fa6960328d49424b4f1897d58df86ffae9466372f312322dc35435"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/dacite_cobblestone.png"
+hash = "76b77143faf75a55608ae859eee72acbce637c475bd7417f7d2f5703c95a9ad3"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/lush_dirt.png"
+hash = "4e2d28a3709b36686e1671ea94dc7a3c0a5bf1905a5f040e010be7067a576b94"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/mossy_dacite_bricks.png"
+hash = "ce630982b593c3612332ed5dc464526da3d2606a3eca45ca5b321a1950c3613e"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/mossy_red_rock_bricks.png"
+hash = "16fae007e59a7ece188c1c7ade4e988e6165fb0c65ba36433fce16a7c039e6cb"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/mossy_stone.png"
+hash = "679faa43b05a70e6761d355a7e55775b95b25c843dd861fded1883f6b3704748"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/mossy_white_dacite_bricks.png"
+hash = "54d7c52f12c7b6f398fdead1b2d768a1989ca8ef328efb263d555ec90d477690"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/packed_pale_mud.png"
+hash = "4278564ccd4b68297b57692af2f16e2990f2d7f4fba23bf3a0aa362859af8f9d"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/pale_mud_bricks.png"
+hash = "7559e8f5fe4d4a19e9c32549e75a4f14f39f38c466aad8161669c9dd281ebffb"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/peat.png"
+hash = "56efcff8ff90c1ac9676ff4a1265f9e57fb0bb8bca872122e90aab0bf63a731a"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/purple_sand.png"
+hash = "4bfd94c2fd993b7783a1753c949246ced3ae394e9072d12fa42734925c820f67"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/red_rock.png"
+hash = "32d9bf2f91bb0c997dee5608fa21ffef08ebd900d6fa74fbfd56b7babe8555bf"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/red_rock_bricks.png"
+hash = "2059eeb7e30b1e3011cabdfdc03ddb74484cde158d471b837b9606ebe6d70074"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/rocky_stone.png"
+hash = "d39b712738e373993172ae8f5872dfeac6bd3145b7d4d0578e25426eacb972d8"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/sandy_dirt.png"
+hash = "616e61042d6de92bdf7223cdac953770cedd93f7e96cf667d63dcbcbddb41446"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/white_dacite.png"
+hash = "8bf7ee7c6050f78fe0e0a0bc1da1809fb1e57336a58ea2dee5faf6065703e6e9"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/white_dacite_bricks.png"
+hash = "b63f05f096404a82a77262e18dffa56708bf473f85b116c4f9d7fb8fb97b0a78"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/white_dacite_cobblestone.png"
+hash = "afe55cf9d508fe5eb69754f9446927a5c8072e91b0df4f918961e3fde4f2f2f1"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/white_sand.png"
+hash = "e4258846a0f465e3b9d58b3fd3dd21f27bd819e93f5fccfefb586e732ea31f5f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/biomeswevegone/windswept_sand.png"
+hash = "cd212f8cd5de5be1b3053b1e761342dd95ffa6f3ebaf6ee91b3a4994dc6b9008"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/cobblemon/black_tumblestone_block.json"
+hash = "5d9184cd9694f0919faf449a8a119bf3fa1391851f41ce0039c14b393a7e4ad7"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/cobblemon/black_tumblestone_block.png"
+hash = "9459dc8a2b70e7efa6da2852ea52d52c13a5243619454fc3c9ab785fad9fbb4a"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/cobblemon/black_tumblestone_bricks.json"
+hash = "097805da886c170ca20726d1b20e4dee443a9f70b597495d3c82cb54825783fe"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/cobblemon/black_tumblestone_bricks.png"
+hash = "d9ee578ec4f94e71faf5b5e0b54a544f2df63c9004cb089559573c3fe82c07cb"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/cobblemon/sky_tumblestone_block.json"
+hash = "1c973c4ec9ac49cb2e952ab7712347e1f72b6299e77e71142e953dfea56cce37"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/cobblemon/sky_tumblestone_block.png"
+hash = "66e46f2e0de721f8865c8351c736d8e7ada181745448bcffe630eb1ab25a9b25"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/cobblemon/sky_tumblestone_bricks.json"
+hash = "781cf6971732c33950fd5c52662c998721573b7e3db5686787d1bf7a6ccb731c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/cobblemon/sky_tumblestone_bricks.png"
+hash = "f4889ceec7a97d55c9fcd05c7ab78c37f80be273173d474a21ea7c1851457fcb"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/cobblemon/tumblestone_block.json"
+hash = "27cfecab01386f75b420ed76e82f5cec2ceb616ea3874629c5e1993ca4b60c4c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/cobblemon/tumblestone_block.png"
+hash = "86a6c162207b75e66e350158a62c622da989b0ba5f4b0a9dddfa9557588ae332"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/cobblemon/tumblestone_bricks.json"
+hash = "790bd3f89eca206e2db9dbecc03e77dcb7d531f9875aeefd8719568c5cb9b35c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/cobblemon/tumblestone_bricks.png"
+hash = "4c5fe16dbd9c26878da4b3b59ed4c8b0a3455843f0564a393b6c522c3d3e36e7"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/blooming_moss_block.png"
+hash = "b2bc67cd0d27a9b712447f652b8a3cb64bbb384b47fd7244b1b92b82a0d8031f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/blooming_sculk_stone_top.json"
+hash = "90f54fbf2a53e8b1edcac60f8a191381bd8779e7d4dacade213c72a7c822a224"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/blooming_sculk_stone_top.png"
+hash = "63c212d0fb9ef6c5b92cfaad7ca65debb699ffd0ac9367ad367ce03a19ce6867"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/cobbled_gloomslate.png"
+hash = "fd5815fb13bc34936d01f99e3f9d27eb9a2d1d0f96a8b27ca061a20a98805271"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/cobbled_sculk_stone.png"
+hash = "e83e96f8e08fce248befa769844c97e6699fb6f02df089122fc0c5b4f9290e33"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/cut_gloomslate.png"
+hash = "a1631afe7d2654c25ad9b998bbe8f37333732c47c9d5e4f49f14a679b770bb19"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/cut_sculk_stone.png"
+hash = "1f3b1e1ed3b0b79aefd1d78023028e7cd43a7bd482247730f0ccb1d5d5df0aee"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/echo_soil.png"
+hash = "a3ef37566f56ab21b2384dd4e76745debee4520aaf2a61ac13ff3c49b9fab63b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/gloomslate.json"
+hash = "672698014e8c2940e840c9c08e3db695ceb03e8063b92f6480a4045e259a5b05"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/gloomslate.png"
+hash = "8265386a6fda650f5cd7f5c99622aae3f821cbd3e893d5ea66d9c1a35bf15531"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/gloomslate_bricks.png"
+hash = "e48e3681916c095e0bf0c09f0ca81e1639fc86c95b3f9f53073c57b0b45cdbf7"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/gloomslate_tiles.png"
+hash = "04c4a81cb2a2b62d46d001079fb99462d9e854b7fd33af33c9bac8ef4d10f8a2"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/gloomy_sculk.json"
+hash = "f9ae1e13748be75299b98bb560b9e136913b7a7f2226fc210bb832eb80d6bac7"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/gloomy_sculk.png"
+hash = "42141459c7d899fef61cffc3d742523be539c05c330d40d5a786872d168aa505"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/gloomy_sculk.png.mcmeta"
+hash = "b7667d393738b9c1321da3053af677ea651d15150f48ef57b12868221f5af621"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/sculk_grime_bricks.png"
+hash = "dabe49874f944cef3a9521cc59c748b469ebc99c497d2f8844c24839a4bdad86"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/sculk_stone.json"
+hash = "d473789b75d28afd47662d605bd04e6b35e6b84d6cd23dade9cae8eb10c46ae5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/sculk_stone.png"
+hash = "d5723dfb735790ce9f27149c2def18fa7de7178608cd255d9ece8ee3f4ad38fe"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/sculk_stone_bricks.png"
+hash = "d43d1b96032ce07554e05012fb0a451df4e8b0fb4c07a1432e3fe7eb2d4e4b79"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/deeperdarker/sculk_stone_tiles.png"
+hash = "ce71d2225386ce299bf39de3a73ec28dffd2881e0db431176a25b52cc3b140b6"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/mega_meteorid_radiated_block.af"
+hash = "e69444f694cc8fb391ab1203777e38e4a6f9667e4fc390426641b2200b979815"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/mega_showdown/chiseled_mega_meteorid_brick.png"
+hash = "618503dd237ace58dfaae1bb40ed5a71678066aa32b6a75d846e0cef68d2f7cf"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/mega_showdown/mega_meteorid_block.json"
+hash = "9639dc7e04d9f49a622dabb3aed78d8d506edfee937c5b539a729be6c859c20c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/mega_showdown/mega_meteorid_block.png"
+hash = "a6c822f0944606af228d80610ab27a8af6b0d98f9af36a80a9f32770583980f7"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/mega_showdown/mega_meteorid_brick.png"
+hash = "037a4ca5820b25dd230f5ffe892eae751421a1ab0d52bec5e9b532c86f336212"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/mega_showdown/mega_meteorid_radiated_block.png"
+hash = "7f27fb2b88827a2e38a3d3fc1b733290566fc05d58af56b443ec7d038b1febd3"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/mega_showdown/mega_meteorid_radiated_block.png.mcmeta"
+hash = "9bc064e0ab1228131c6ceb3841205031c9cde12f7c8288352b0f8fb9be3b83f0"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/mega_showdown/mega_meteorid_radiated_block_e.png"
+hash = "7b67532a53acd1c54d4d0557eb5093f5892fa6a38e699e57c6329946f310e743"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/mega_showdown/mega_meteorid_radiated_block_e.png.mcmeta"
+hash = "9bc064e0ab1228131c6ceb3841205031c9cde12f7c8288352b0f8fb9be3b83f0"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/amethyst_block.json"
+hash = "ba76dec9da5d479bc5740642cc17427038c09e86c19ebfc15d8a6ef11412952b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/amethyst_block.png"
+hash = "706c976fe508a838df1eb2679d59638efcad2e0b9a4d2b93f22511a58289738d"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/andesite.png"
+hash = "cfbf3f41f004317375d1d1bc11221eeb73748ec2e8d7c70204cee4e376f291c5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/basalt_side.json"
+hash = "17b3411045b254ed7762830477978786a635b25d680a3ea921c10f4fdb7fd3ca"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/basalt_side.png"
+hash = "709877cb43044f64f2281f0c527fa3e361da734b0910cef76657c60feacb6bdb"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/basalt_top.json"
+hash = "17b3411045b254ed7762830477978786a635b25d680a3ea921c10f4fdb7fd3ca"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/basalt_top.png"
+hash = "4c1aa231b0f270229bc7ed7841b20fb6ea97a9720b5d3d278165f0699ff6f607"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/bedrock.png"
+hash = "bd072f51b56d5ec367aeb748cce877841d9e15c1a38a00aaf4eeda2452867d07"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/black_concrete_powder.png"
+hash = "e9c49d50ed362723c35e3e34dd53e591b8467b8014c62698c5ca7cfefb27e14c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/blackstone.json"
+hash = "69a1705822dc25c97b76b4e9d0a9e709bcda1b67a57df13f48052e0d6156ebb9"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/blackstone.png"
+hash = "db0c933431c9d229b973169361ae3c9966f59c8cf290e1dfcbbb8d91ed3ae0e0"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/blackstone_top.json"
+hash = "0b362995198e0b13404750e5414537da692be00883ab7c4d5d546b9d761b3625"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/blackstone_top.png"
+hash = "dc17f96076ee5be4ac4c3eeb5b6153a609cc8d9c7cc0f0b868ed2cbca3e4e789"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/blue_concrete_powder.png"
+hash = "d3f97a59395130f607e618d4092fe5f68064a6eacc685673a11614f6c3094f88"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/bricks.png"
+hash = "997a26d1d1c0f3e56d1afddb20eef5fdbd59ef579d817b65342659bde3de9dde"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/brown_concrete_powder.png"
+hash = "3aa5b3f9a8e60ee378753614189f317461c2b976861d8e2bf5ba5ec022088373"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/calcite.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/calcite.png"
+hash = "554053d54b74f9d6bd82222999993d3483c1767091ec761d252b531cab747d6e"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cinnabar.json"
+hash = "e0fc19bb5646fdbe35acd81da352461bb69dfb84eba3f818a35b8c01705ba3ec"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cinnabar.png"
+hash = "41949eac134e824feac58bc1491b5b4ad27c7a9f624ab4cbf6b36e1d9896f7d5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cinnabar_bricks.json"
+hash = "e0fc19bb5646fdbe35acd81da352461bb69dfb84eba3f818a35b8c01705ba3ec"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cinnabar_bricks.png"
+hash = "47b75bf444b889417c1947c3d9c95ccd33fdbf7eb68e8bba9dbf461790f2fa4c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/clay.png"
+hash = "b50139b8ba51c10d673bd86008da3104253a13512eaede33e2de7e32cb0f8b5d"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/coarse_dirt.png"
+hash = "97457e5972d45296cbe18fdb3dace873d1a9fb66f8a156d9d45c927a141402a5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cobbled_deepslate.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cobbled_deepslate.png"
+hash = "6b0eb6be991b4f9418b1e1cdd734b96830919a66f1c62bfc85151ffa7dc17c98"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cobblestone.png"
+hash = "4409da6d3083e9864b7b8ca1392fe14dd2e5d3209430ed308e4fd9c0cd4db4c3"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cracked_deepslate_bricks.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cracked_deepslate_bricks.png"
+hash = "f87be91e1d1e2f849fbe3281f374d91e8ffc99672083cf2703f5814b162cff48"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cracked_deepslate_tiles.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cracked_deepslate_tiles.png"
+hash = "3868635223bfc813192b7ab842858353ec088b4bde86705f66792e4d317a99d1"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cracked_nether_bricks.json"
+hash = "ae5f646990a35c15f3dd429f17ab74999569890086a0b84f5ee9fd60e86ef974"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cracked_nether_bricks.png"
+hash = "139055ef49f3ab207f59fbd078dcebf8015b72411dfbbd8a07444a3a1b9a5a08"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cracked_nether_bricks@1.21.3-.json"
+hash = "196e70e71f53612b9a00e8535b9be55cf3ec8dcbc6abb903a445c9240556774e"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cracked_nether_bricks@1.21.3-.png"
+hash = "fa89e6a23297f75e89b49efdead2a87296fb1798b4d0bdea5f78846ba058e677"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cracked_polished_blackstone_bricks.json"
+hash = "c3abcd484cbb17bce02e9d08225fd45b8634c649db6c74ac553dd99736bd0b89"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cracked_polished_blackstone_bricks.png"
+hash = "b51af3bc443a208cd07d589cc89a1aaade46a489b413a0027dded478e68478d9"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cracked_stone_bricks.png"
+hash = "c243cb4ba9e3b883fbc92b87f1e5eea9bd0780ebead87246f6cb49ba658d0d92"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/crimson_nylium.json"
+hash = "c3abcd484cbb17bce02e9d08225fd45b8634c649db6c74ac553dd99736bd0b89"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/crimson_nylium.png"
+hash = "9c3a06db1d9f3d34612f3b1b788fbb6ba4b59ac121329093d0fac744f299844e"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/crimson_nylium_side.json"
+hash = "8b2fe211ee985748bf5b943d6d89daafbeb8d6029ee0ac48b2ec93f6974ac7ac"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/crimson_nylium_side.png"
+hash = "3349c200bf035411a77ef0f245093bc155c0f6437df4442544a98eed9d0756e7"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/crying_obsidian.json"
+hash = "c3abcd484cbb17bce02e9d08225fd45b8634c649db6c74ac553dd99736bd0b89"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/crying_obsidian.png"
+hash = "67ec2131bc1a7e49eda808556a2b199355ea8c8ca4b4f5ee9a7ff61a442b4770"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cut_copper.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cut_copper.png"
+hash = "75b1f4f17edc6e1656750f9552c46bd6414caf79d06ad3e87c437bb95749fab7"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/cyan_concrete_powder.png"
+hash = "43715831d6e0ae1de3e9847206cbd71348b9739544e1cfeb1db522d93dfe712b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/deepslate.json"
+hash = "d68facd33d61baa266ce0a9ea240fd283f4fc85f80e2e595f1eee6dbc2d376b9"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/deepslate.png"
+hash = "ca21fe74eaf98f4df7951f8f8ae0accbcfda779e08d3e5b885d7c9dba45305e8"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/deepslate_bricks.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/deepslate_bricks.png"
+hash = "b6a57bce141d693623fe7a039135afb6303304ac960161a29b7e92db0879c6ff"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/deepslate_tiles.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/deepslate_tiles.png"
+hash = "38e86d9a4f2fd72395297bda0da16a307daf000b35f513647428b40654882e6f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/deepslate_top.json"
+hash = "16e08c10b6c9cf590d470d3e9c93e34287f5b2a91c305e4129eac52bc2b73907"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/deepslate_top.png"
+hash = "a4bca3a73f0444fc77257b2c2211927aac1f70109107f32a0a3c018669c6d1be"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/diorite.png"
+hash = "98f0759d68f7d9675aa6fe7f156cb1ddeedbf4090236505dc8c4ea99cf05767d"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/dirt.png"
+hash = "bade4a690b03f3d89f6944d4153fad142ef6264865d29f86be150cee0d591fea"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/dripstone_block.json"
+hash = "b2869f1eb8608e1e3dd6de6bcc6e73deab78c0eb1af346fd03890c4a9038ad2d"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/dripstone_block.png"
+hash = "d8a9f99a433d80f967a94e320258e9bb59fcbe94d9cc424ec0e821aaa69e75ba"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/end_stone.png"
+hash = "357e93236cc1cf0d86268a657aeacf65c4a48c4c957aafd426ad73e47999dd8d"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/end_stone_bricks.png"
+hash = "e7680f9568ba8fae583b3988e67579889dac98c97d394df2e96eb13ceb598f32"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/exposed_cut_copper.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/exposed_cut_copper.png"
+hash = "bdc852edab9d14007cda42002e72eced7f4fc8669f2351adc9535a37042f711d"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/fake_grass_snow.json"
+hash = "2949ccb0ce92410ec164675d1ebb159afa9771605b4f5643f65cb652f44770b3"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/fake_grass_snow.png"
+hash = "57cdbbbd560a25884717d051eaadfd5a58271c5d29f235a1f40012f18015920b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/fake_mycelium_snow.json"
+hash = "45dfddef6416c53254ead0ee7ace487b149878e91648f4107a76e8b1933ee4cc"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/fake_mycelium_snow.png"
+hash = "57cdbbbd560a25884717d051eaadfd5a58271c5d29f235a1f40012f18015920b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/fake_podzol_snow.json"
+hash = "e11753c27b15188a6d06762cd0fada1269ecf994a053018a53c24d70d2d0b796"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/fake_podzol_snow.png"
+hash = "57cdbbbd560a25884717d051eaadfd5a58271c5d29f235a1f40012f18015920b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/granite.png"
+hash = "011a63e5ad5706942ee9b4dafa2d872109f1bb2f56061aafac5ef6a596a74921"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/grass_block_side.json"
+hash = "2dd477f4b6401f5e5309920041765fd58ee1bae2be5006e7c546c0ca9d4276d3"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/grass_block_side.png"
+hash = "1075291d27daa567344a5d8c0ed5550ee337f07174147a91c9c5efd7b79e9d08"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/grass_block_side_overlay.json"
+hash = "9f725789598f295dbc5dab29daea0b9002b55b8428ef29396f5a45dcdd4e87e9"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/grass_block_side_overlay.png"
+hash = "12b7cce06c9fea7c3fab4c4ff082d2c96ee089b5de6c24b75d3b8e0cddeef11c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/grass_block_snow.json"
+hash = "2dd477f4b6401f5e5309920041765fd58ee1bae2be5006e7c546c0ca9d4276d3"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/grass_block_snow.png"
+hash = "36147573c835c42d39e9890e23d0836bafa79db769b378293101a74d71382ee1"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/grass_block_top.json"
+hash = "2dc1a84a15664af1a74295b9e740f4452a701db59d1218dcda40639080852fe3"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/grass_block_top.png"
+hash = "460f2b6fee55c336937a38585f876c1620d72722d37696e1f1b126c2c239c46e"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/gravel.png"
+hash = "154ac57b7ba4876407bcfcdeaeccc0ee6519c82bd87bb657c3a9f1b12adcca67"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/gray_concrete_powder.png"
+hash = "e4514db4c54556e13d4c48652511962cc9bcd9a6e917c28f3cf9096e1f423d34"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/green_concrete_powder.png"
+hash = "582c3395090c71129a3da26a8c64f63fed827f74b1ea60241d00b749f18909ee"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/light_blue_concrete_powder.png"
+hash = "f07b661dd39bd3cf6957c2dac0d9ac24b10d0b7d157805c1fef02fd7e198d828"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/light_gray_concrete_powder.png"
+hash = "624833b2e3028e057461a20d87f5b20f062599b1b185665e49e2c88b484472b3"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/lime_concrete_powder.png"
+hash = "d39993f32b29f84d8a1b8963ea5959c6e6ae51f5b6fd37af2724e3a233a17a15"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/magenta_concrete_powder.png"
+hash = "635070bd8b3cba4518579639e8103142f0d89dd0659253a6d01cd3085249faf8"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/magma.json"
+hash = "df4aef6376f9ca2d8081aa8de56cbd5cc67d7aa6ed2405f9859281063b40b286"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/magma.png"
+hash = "85501f285e15e4c1143b402e6199f686b6e2730a5ee4e3263ed0fe989e3df62c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/magma.png.mcmeta"
+hash = "aaf0ed9c58bc8aed21cd08c751722c0262242919da2014ec484f3ddaa96e88c5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/magma_e.json"
+hash = "df4aef6376f9ca2d8081aa8de56cbd5cc67d7aa6ed2405f9859281063b40b286"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/magma_e.png"
+hash = "85501f285e15e4c1143b402e6199f686b6e2730a5ee4e3263ed0fe989e3df62c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/magma_e.png.mcmeta"
+hash = "aaf0ed9c58bc8aed21cd08c751722c0262242919da2014ec484f3ddaa96e88c5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/moss_block.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/moss_block.png"
+hash = "ad7e8f5b71ea12adcc8c2f151d6fb3a07530635381a9ee2ecf6e6af37cc6dba5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/mossy_cobblestone.png"
+hash = "9b379842c28dfa3efffdaa52719140c1713d18d5105b1bf0ee6f39831b988d11"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/mossy_stone_bricks.png"
+hash = "2bc89382421b67b477c73503a73c99ceecac7136b9743dfc9e66bd367a44102a"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/mud.json"
+hash = "a1111241735289ec8ff83227dc1f38215a783fbaf4b01cb039a7ef7083e23786"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/mud.png"
+hash = "35b7949a5e0ac2e7700254068f0ab347b267cc556a4c9be5b2868dacda663bea"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/mud_bricks.json"
+hash = "a1111241735289ec8ff83227dc1f38215a783fbaf4b01cb039a7ef7083e23786"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/mud_bricks.png"
+hash = "1f1928bbcd460a4ab3938053ac9af098e7fc4fe9432a52d9a758853fbbad740f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/muddy_mangrove_roots_side.json"
+hash = "97a17497c40554f12f2df6bf7eb9bc487fa386fc167d0b1f8d867482a378287f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/muddy_mangrove_roots_side.png"
+hash = "e18ed86e2975a6aa4611093c47314122aeb35b89f8db6f240839cbf83a1e6429"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/muddy_mangrove_roots_top.json"
+hash = "f8325adb740b74d019702145fa963dbe66f2b5cf8ac9f1266924891ef0bdd44a"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/muddy_mangrove_roots_top.png"
+hash = "93e514f33734bf8635c24b2137efdb3963e786a78e20454a266eef3428d3d140"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/mycelium_side.json"
+hash = "8b741d8447bcd95ad7a5d3ce81f4edc0ed6f2a28201ed9bf3324f5bea0735666"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/mycelium_side.png"
+hash = "898e1fdd3e1bab4a7162a46c7bce6a22f13cb8992dedca2e7bc5fbe987ec5a09"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/mycelium_top.json"
+hash = "e2aebdffd8617f88a20eb8d247970a7c054f12293a09012fc9a4024f64673cfa"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/mycelium_top.png"
+hash = "cc2ea3da34e4205717140baaf2d26fd8462b45dbfa258cb3e8374addfb387883"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/nether_bricks.json"
+hash = "ae5f646990a35c15f3dd429f17ab74999569890086a0b84f5ee9fd60e86ef974"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/nether_bricks.png"
+hash = "77152b43fa9049b088a5e7db0adf245e04d1444729200bcb9207202f24243c54"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/nether_bricks@1.21.3-.json"
+hash = "32201adee993f6818326a225d3265bb685ae676276c426791e9e268647efaee5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/nether_bricks@1.21.3-.png"
+hash = "b63dc3473133f6aeaa377b64b2f66d9f6d521ecb94c3c453ef55dc1e7f913d9f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/netherrack.json"
+hash = "48111b56f7dc225bd4970ee406c38cedc6a3714c1812363e9f169bb8d70ea021"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/netherrack.png"
+hash = "5262b723982db96c7a32ab95c6e0422e2928bb134a0076df0ab6702ad2725d5c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/orange_concrete_powder.png"
+hash = "eb80bb92b9c41a3da60b2e0dd7ac7807f8715df481f87ed515242baed27c66d0"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/oxidized_cut_copper.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/oxidized_cut_copper.png"
+hash = "7bfca8ed5bee4d88b4b7d353b8a7e1c0b852412d9e2958236b12f5232b190220"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/packed_ice_bricks.json"
+hash = "965df7147bf39666832e0842af0433c092e1dd267634a483f88df477f3daeb21"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/packed_ice_bricks.png"
+hash = "94183fb22720f3c72184ff04b70ff56d113aed82e776cb07a10d9e57a684d227"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/packed_mud.json"
+hash = "a1111241735289ec8ff83227dc1f38215a783fbaf4b01cb039a7ef7083e23786"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/packed_mud.png"
+hash = "c5beb1978dd5e4bfc95fe9f1c80887ce5d4bf355529f20c5c1978bb9acba2aad"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/pale_moss_block.json"
+hash = "ae5f646990a35c15f3dd429f17ab74999569890086a0b84f5ee9fd60e86ef974"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/pale_moss_block.png"
+hash = "dcad38fc43ecd482254a45f17991b771c603621f38c7a6da8c9d6b0019d67ca4"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/pink_concrete_powder.png"
+hash = "4b5ae8084625641a74881f067e97b3be058f1d8cfc20f849a585c2bd8f6e4fb5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/podzol_side.json"
+hash = "ccccfc3cd1b76dd43f9548113d99b9634b4fac340e18918a0845d4f0f370afda"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/podzol_side.png"
+hash = "5f21f1ca72b36df13603e506a52f0b77433d441a1fd98bf6c80ea0f83e641dec"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/podzol_top.json"
+hash = "e10fce3c91115e75d04c2006314f5aede9d926947dc660febb0e5db5b990e8e1"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/podzol_top.png"
+hash = "436024e3c46f2e77be70e16486a8de61d5b7c71a76bde0b65fab17446e4c222f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/polished_blackstone_bricks.json"
+hash = "c3abcd484cbb17bce02e9d08225fd45b8634c649db6c74ac553dd99736bd0b89"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/polished_blackstone_bricks.png"
+hash = "523caec0a067c28507cd0e0a0cf98cd50ebda0704d1320dbb92857bc703e2fa1"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/polished_calcite_bricks.json"
+hash = "965df7147bf39666832e0842af0433c092e1dd267634a483f88df477f3daeb21"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/polished_calcite_bricks.png"
+hash = "f5402aed63b1c5d99d30dfbde98bc95f7843f5e8b06acef8eede33fac598733b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/potent_sulfur.json"
+hash = "e0fc19bb5646fdbe35acd81da352461bb69dfb84eba3f818a35b8c01705ba3ec"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/potent_sulfur.png"
+hash = "9d7cb9e55a9db6a2dd920f4e73e563fa89d58edf3c8de8b3bc06a161cc9a6990"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/powder_snow.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/powder_snow.png"
+hash = "1ab77446c8f937fd235ce307e329c85d9b4246d1dae574bbeb3d45a3c0ec5a68"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/prismarine.png"
+hash = "0f220f1c87ab96325dca6c63d3526a41776edd785b23086df3e37dd42bb7c12f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/prismarine.png.mcmeta"
+hash = "750270444817894843fe9b4ca74c73d63a728b072309256064871c22792ea6b4"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/purple_concrete_powder.png"
+hash = "cfe0028fd7dc82149c8e89ec7ecee24ae0d1feb71c09cd1fe8931b3e6f228c80"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/purpur_block.png"
+hash = "0ac85f45c3ff5aaf7bb9af688d98a66981d81e879666f27558ce23aafc465057"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/quartz_bricks.png"
+hash = "66ca38f159faa288dd44df54142dd091b5fa525ac7311857000f55a980f83aba"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/raw_copper_block.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/raw_copper_block.png"
+hash = "fbf5de44912fd53631eab64b28ed2847cfe0fdabd52420ae7548ca3285a7636a"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/raw_gold_block.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/raw_gold_block.png"
+hash = "e84112f8ba4c0342ab57c348224d07c331c0ce7c73e51e71f82c91a56ee3a089"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/raw_iron_block.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/raw_iron_block.png"
+hash = "a7f24d67fb8994b1d69d33ac7d4d5d7c5f9b3edacee55b8b9319650a2fc90cfc"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/red_concrete_powder.png"
+hash = "54d5e574b8c0c70a0d2614a693c6e2bbff30a1edd3e884e2421d109d89e4b98e"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/red_nether_bricks.json"
+hash = "ae5f646990a35c15f3dd429f17ab74999569890086a0b84f5ee9fd60e86ef974"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/red_nether_bricks.png"
+hash = "d915b17760c497d6119a6591b4bcee94ddf6e699ea37326631c42a1d7d43f249"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/red_nether_bricks@1.21.3-.json"
+hash = "32201adee993f6818326a225d3265bb685ae676276c426791e9e268647efaee5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/red_nether_bricks@1.21.3-.png"
+hash = "2b394281964bfe5c2655be8e407ecfbe5346026586f407717a327db06e83cf73"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/red_sand.png"
+hash = "de1c96e19615cec45da43f216ec0d3d121509f4a57fca51b8c1de4dc0157b47a"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/resin_bricks.json"
+hash = "ae5f646990a35c15f3dd429f17ab74999569890086a0b84f5ee9fd60e86ef974"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/resin_bricks.png"
+hash = "2a91f8ce58c5fd74bd016c193a2e7e3614dbebf2849b2c7936adb7b29c429db8"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/rooted_dirt.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/rooted_dirt.png"
+hash = "15c32fd4327058d68ede1a5f2643f60c7c72d89f22adc217b8fe803372195156"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/sand.png"
+hash = "6f2b60e882990b2c91b856e3425970d52e4698f4b8d752c807b13a399e47f5d6"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/sculk.json"
+hash = "a1111241735289ec8ff83227dc1f38215a783fbaf4b01cb039a7ef7083e23786"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/sculk.png"
+hash = "dcde08df34a16e6e66a04383a751b9a4fc8d66ef6435b4358340f2bcf526209c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/sculk.png.mcmeta"
+hash = "b85efefc23a5531264d18bb62234a3fd36f8735a4aef0f2f3bb7cdd555cd8995"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/smooth_basalt.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/smooth_basalt.png"
+hash = "28a1eed5eb595db6fc94ceec25575412575bdcf8831507687575574061028a41"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/snow.json"
+hash = "9d06869cc3c9485a7bc31fea18ba305891d0e021a37fa69e3b527c51345a8cfe"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/snow.png"
+hash = "57cdbbbd560a25884717d051eaadfd5a58271c5d29f235a1f40012f18015920b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/snow_bricks.json"
+hash = "965df7147bf39666832e0842af0433c092e1dd267634a483f88df477f3daeb21"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/snow_bricks.png"
+hash = "e47e7c8b5e6ad7f488f493c04ba4526d4ba28d34eaa81adad3ba1800ba0be8b7"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/soul_sand.png"
+hash = "a525eb87ba8ecabd395c1514f60ec421070372f666a09b412d7a543c02606647"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/soul_soil.json"
+hash = "c3abcd484cbb17bce02e9d08225fd45b8634c649db6c74ac553dd99736bd0b89"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/soul_soil.png"
+hash = "13fb41a27bec683f35913cea2d7b6dfc8257cf0a3979f094f3c757b2fb8b8103"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/stone.json"
+hash = "d21d4c75c0840cffe855f6b468da637d5c970645eb22886be5771b7906324ad1"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/stone.png"
+hash = "eec678bcbb0255a42142c146f2bbd6ba721528fe54933e641f3878299e64c56d"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/stone_bricks.png"
+hash = "b63133fd482774be861085d25eb042af97bff28506fe81d41e09fd65ba8fe10b"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/sulfur.json"
+hash = "e0fc19bb5646fdbe35acd81da352461bb69dfb84eba3f818a35b8c01705ba3ec"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/sulfur.png"
+hash = "2aa4e1989172b9bf49d9559f7b3c3ee210dca7da7c542ed4f9f2e3a3ff30542a"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/sulfur_bricks.json"
+hash = "e0fc19bb5646fdbe35acd81da352461bb69dfb84eba3f818a35b8c01705ba3ec"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/sulfur_bricks.png"
+hash = "714bffd0cff84cec5822a98089c76e355b5d54597b5bea640b6ec91bb86b244a"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/suspicious_gravel.json"
+hash = "0b71656431ad74f9804282ac3759a2fcb4fbcedaed7e2359232feff6f87b1d56"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/suspicious_gravel.png"
+hash = "243b57f7eae64081e499832bbfd5c0fcc77654656ab45cc2ca436952c9ae0807"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/suspicious_sand.json"
+hash = "9c9b462f996de96a5d5da3f739fef314474702bdabca622216f49e09d6fb18b5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/suspicious_sand.png"
+hash = "219fa6b4038339b6b6902974b2362722d80430d4f9a047417300951c2fc69ee7"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/tuff.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/tuff.png"
+hash = "26967cf7fa6134bd2df93baab5e96fe161f4a30c27f4482ba1466985c2093fe2"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/tuff_bricks.json"
+hash = "2f43aa6e8fcae3f018b1cbd6e8dc85a13e53c54b1943889acc922dc8b869fde4"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/tuff_bricks.png"
+hash = "9de7cf5e3adf8b75a5a30d7181dd1d8bc879436b95dcd9b1a4a8c2efe95c8497"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/warped_nylium.json"
+hash = "c3abcd484cbb17bce02e9d08225fd45b8634c649db6c74ac553dd99736bd0b89"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/warped_nylium.png"
+hash = "9f1b07cbf68a0fd56b865e0eec94242aac041d3546da992d34bbcaceec477c82"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/warped_nylium_side.json"
+hash = "bb1c29c269a74c8ed78443f3a8501491a93d6a0aa1b774dafc94125854077da9"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/warped_nylium_side.png"
+hash = "4f87961bf491ac8bd626ce1c0c2df0b67956b56854b2673da5d5d16f2f6fcbd0"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/weathered_cut_copper.json"
+hash = "5d52a3a3baa47ea041c2d102dea1d97c540bf2d5dafa4b1b04374a0231f05606"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/weathered_cut_copper.png"
+hash = "0eb42b376f4d092437d7b99260828bb2dd108f8d49b010b50796ff9bce11d7c5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/white_concrete_powder.png"
+hash = "5290651fe361c92620ac9f879b43679a04e3658b1319793946ac8adaab90cf79"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/minecraft/yellow_concrete_powder.png"
+hash = "d568ce76095790686d3eaa78eb2b464b893c2e3448e87c8c81af39ef0932c1b7"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/pyrellium/burning_nylium.png"
+hash = "12fdd194fe0ee8c5dc00d6a5e622fa55f22328fc3e3afd7c93f46e998873e36f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/pyrellium/clear_amethyst_block.png"
+hash = "065edd74c23f66b1f80835d3329768bfce8908a775cc159d5b4c26c55bc9fcfc"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/pyrellium/clear_opal_block.png"
+hash = "6a01b1fbcf4dd6654dc6af8fa46363a56d2cd8df40205701df58c1d17bca7a87"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/pyrellium/opal_block.json"
+hash = "973f2acfeda0714cbf035a05acc3c6861a64ee50f5a7d4e65c6e2cf46e40f03a"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/pyrellium/opal_block.png"
+hash = "8aaa7a8df7fa8668117e2f5770acccbaa2abb218e0d68fac35c1fc5c7b5cd67d"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/alpha_grass_block_top.json"
+hash = "53bf266b5c95425469bcaaf67bca88df922d01cb748a7644b1f02d44d724236c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/alpha_grass_block_top.png"
+hash = "a749b00d0c18e9903ebd1ca7eae46c252a3c5bb2b17380f329d0a495fa11d514"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/argillite.png"
+hash = "4444b4dc261929a703d1ba1eaefc8f2dca481460e4f294836ad80b861bdcfd47"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/ash.json"
+hash = "d7ca053caf4cbefe72b4a60bc3f709052f9d5ad79259aaed70eb30017d31e332"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/ash.png"
+hash = "347a212fa80c28ad687810df5486f9fd8f97afff079ccea0d8d10f0c23380c09"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/ashen_dirt.png"
+hash = "9568cdaaa5717e0d5168b6350d0eaa93421ee47968fc2f02229050aa2757aaea"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/brimsprout_nylium.png"
+hash = "0e7b709e7b1e15ffbed08adfae2a27d8e26cad32f1a234a98d57770641968f20"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/chalk.png"
+hash = "a744050696a042d223f0c738f3a1df24afc28d266266925c9fcd209724e2e299"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/chalk_bricks.png"
+hash = "884c9981de5d011e594fdf24a199c809b8c9a8ebfbe388e3e783118114dfff4c"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/cobalt_nylium.png"
+hash = "12a74e4307e778184ce401aa46cb2cf8fd3718cdde6181a72449354233e9ad4e"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/cobalt_obsidian.png"
+hash = "dd7ff64d0fbd6f4d98c6edde1c0e778d76f98d5288e8bebd46822e15c5715987"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/glistering_nylium.json"
+hash = "a7630ea635a606634c8cd1006594e38323974e57c849c5adf97c8b3c26e36b60"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/glistering_nylium.png"
+hash = "df05da3d162a2bcc668fd1c9e2fd8d7da8b0e876a6ed838cdb02a6c4ea6d1de0"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/mossy_stone.png"
+hash = "ee70e441e66e7b5f62c390f620da37c7ea3d646b0260658482c894518cfd01c4"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/mycotoxic_moss.png"
+hash = "ce50081ec3e9c8410af382b2471006881d3cb94e73a170728d6520aacce3b086"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/peat_coarse_dirt.png"
+hash = "c9b402342cb76945f7c70ff6fd3b79c1f11303b65f60ba8b5996f8b2b031f37f"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/peat_dirt.png"
+hash = "91e4e0cb39b7c352eb8402fc9bc53e52c561dbb81b43812679fb6f344181ebab"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/peat_podzol_top.json"
+hash = "b04502bd51cc43a18721dc538580b3518ead2dd59d00d553da2363672b93f25e"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/peat_podzol_top.png"
+hash = "73041e4a3ff1a0e95dc7de116d3991f509526149578b689b1b9ddc539f787830"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/prismoss_overlay_top.json"
+hash = "fca0b1074f044842b9fc704f2ffd621fa6b2800b8accac6bb829c84d264db694"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/prismoss_overlay_top.png"
+hash = "ca9f349a5baa3c1d761808b24567a1396f5e4bb356c90bf38ec9f13b10b8f9ad"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/raw_redstone_block.png"
+hash = "4d0961956231246e74f403632ddfd52f5a7bc47b94ef4854fe97a013f98736c5"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/ru_grass_block_top.json"
+hash = "954bbabbdc4c24e74e63fa02122a60fea4e18902dc0d5422e28701e90aa2c180"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/ru_grass_block_top.png"
+hash = "9829187ca848d722fb8e33b895ee30a3e6edaab7eb305f97627d1a52ace41778"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/silt_coarse_dirt.png"
+hash = "dbee25050aef77c208541d966b76f65459082e61ed619bd1a4ac0c8d33380e44"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/silt_dirt.png"
+hash = "548eaf89d7edb9a7a3be1382b62f6581694d19fb77f9523bd37a553cdb1d4857"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/silt_podzol_top.json"
+hash = "1313eaf676642ab22fc550109c8c9665d727a4d498e3a5345e7d2236a5627683"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/silt_podzol_top.png"
+hash = "409edea0ab5d0fa56c9339961f7754bb976eb07275a0af65f47eba20e90f0523"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/viridescent_nylium.png"
+hash = "b2edcbbd909ac7aaf8c1a2f4aa32e055740870dac61de9b8e224f84a0f51d5ff"
+
+[[files]]
+file = "config/connected-paths-compiler/textures/regions_unexplored/volcanic_ash.png"
+hash = "90aab949220c811ac11492ed77466ab64535ebf792f9551e379f8afa91017d81"
+
+[[files]]
+file = "config/continuity.json"
+hash = "00267a602028cbb037dcb0b5f803db31bed284235ca9c1ea189ad4179311a2f4"
 
 [[files]]
 file = "config/copycats-client.toml"
@@ -895,20 +2407,12 @@ file = "config/create-server.toml"
 hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
 
 [[files]]
-file = "config/create-stuff-additions.toml"
-hash = "e4a3988ff64923d8e08952951186cc6a67a5a04427766f5322c8e0a67077c5e5"
-
-[[files]]
 file = "config/create_jetpack-client.toml"
 hash = "89094f05746ba946d303ca7fd7888094c34165b4af507317e081b6c9b5f7ecc3"
 
 [[files]]
 file = "config/create_jetpack-common.toml"
 hash = "c536b2065a1cbb3d1c20e2e7edf24d53c9d0c29d01007f36246f6390d170c0d1"
-
-[[files]]
-file = "config/create_power_loader-server.toml"
-hash = "5c8b5c30f43e493b8e38b5a1bc767f5c117560ea1d9970d9c850dd02040ccbf2"
 
 [[files]]
 file = "config/createaddition-common.toml"
@@ -921,10 +2425,6 @@ hash = "02722c7d0985d1fb4b3160cbd3a7d94eca1ab633f884ea5db74d9903ad914bf6"
 [[files]]
 file = "config/createcasing-common.toml"
 hash = "40e00755051edaad49508b8a91a84b90b623351f26fd5d8085c3ca2982f4a324"
-
-[[files]]
-file = "config/createcybernetics-common.toml"
-hash = "8737b3416bffb32213be1ac1ba7717b8bc68b854a28265044112e8b5f86cfc98"
 
 [[files]]
 file = "config/createdieselgenerators-client.toml"
@@ -963,14 +2463,6 @@ file = "config/createnuclear-telemetry.toml"
 hash = "0dd8c85984c93991f042362d625928e24b9a7df559b8d3fc4670eef0c0207819"
 
 [[files]]
-file = "config/createtailwind-client.toml"
-hash = "ce621b222bf94aa89ebdab9449abe30b05312aa63316c46d754c72aaa031b025"
-
-[[files]]
-file = "config/createtailwind-server.toml"
-hash = "bbd5558095a955b90f6365b1e106ad18fb1edcb6afcecff352f9498e8d6a1111"
-
-[[files]]
 file = "config/creativecore-client.json"
 hash = "acb6c8c1394d4d6f2d0c98d5c314c5ef8ad34b8a76f0a420fc596733bcbc51ac"
 
@@ -989,6 +2481,10 @@ hash = "8ebd8ce17fd98dc18dde0d3271b9237fbc98d9664647940308c9a4d7804dc200"
 [[files]]
 file = "config/crittersandcompanions-common.json5"
 hash = "6c71ae8e49bbd1da8e98d86e218db5479e62a540cf44c4df49426e4d2b690209"
+
+[[files]]
+file = "config/ctm.toml"
+hash = "b406070e0bc87961c211c5bb62b2754ed3bdba70cdf6975ecf64aff351b8d68e"
 
 [[files]]
 file = "config/ctov-common.toml"
@@ -1052,7 +2548,7 @@ hash = "5df33a55d688eb2dea2e918cd698ccbbd84fc9993bb9f74849bac5482e7c1595"
 
 [[files]]
 file = "config/embersatlas/client.json"
-hash = "1be64390cd1479ce28341f80d02b58b5accad9a9663d775eeca1fa97257e5e05"
+hash = "bbe3388b283d9a9fbed04b0ab5f826c28bd8cce9bfbd53f29a1fb2a7e9ba4f66"
 
 [[files]]
 file = "config/embersatlas/rules.json"
@@ -1065,22 +2561,6 @@ hash = "840e66ab53723e91c5d48bb2f8d495860a55e24364bace65b06d25a731097643"
 [[files]]
 file = "config/emi_ores-client.json"
 hash = "2a142816c58a75278aaf6fa283dc5e3b8e7fbaf8887d04fe29b200414d1aaa42"
-
-[[files]]
-file = "config/enchanting_overhauled/enchanting_overhauled-client.toml"
-hash = "0b4bbb2b0376235cc22a52b0b0406a9f3ec90b610f8984dbe4f906963312d30d"
-
-[[files]]
-file = "config/enchanting_overhauled/enchanting_overhauled-global.toml"
-hash = "a91f684e7703319932085fc6456d65b42756a3fc6d43fda46a408490f2f609d8"
-
-[[files]]
-file = "config/enchantment_core/enchantment_core-client.toml"
-hash = "e8e9cf7fb818f756d92ed23a4da10225c853481cc8d477e68d02170ccd53a5eb"
-
-[[files]]
-file = "config/enchantment_core/enchantment_core-global.toml"
-hash = "9d915a8221b0a04f3932731c2b32b11e2ac6b8fedbe66f0d07902394b60e2864"
 
 [[files]]
 file = "config/enchdesc.json"
@@ -1144,7 +2624,7 @@ hash = "04bb6d8a49b34188b987742c980ffa641574f98c363e735059c54fa7d085ec3e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "c54d70e0c3297d55298a4abd2fee6e787b1172e5c9af5f8f841a6b44bbb57364"
+hash = "41e7232118f20196dca3afefbbac4f4486f59c400fdfc4bde0981141968b5ce2"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -1156,7 +2636,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "89ed90cbbf144eafe2c715fb2d0ace2e9643086367340b034b8dfd862b4ff028"
+hash = "1d36559e07b3b3191d86a22bfa895fb2663cad64c0ed7fb80e2c528a3dd3462f"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -1239,6 +2719,10 @@ file = "config/fml.toml"
 hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
 
 [[files]]
+file = "config/fog/config.json"
+hash = "f4d8242655203cc8d4f35383e24303c7b7414a7bca308b4b195e9c755d3f578a"
+
+[[files]]
 file = "config/forgivingvoid-common.toml"
 hash = "eb8a4e3d180aa81e4c71fc97afa8d7a94a657d9c3cddd04f3d9e2b56ae6f9982"
 
@@ -1258,6 +2742,18 @@ hash = "103317c4c1c5ae1421946c921428cbfbd9b2a17ee37115d9778d0b22e3b64e19"
 [[files]]
 file = "config/galosphere-common.toml"
 hash = "411eb40bc5b24496d2523fc9ec041abcbe85ea45153dc6b5f5bb7bb7c4fb1760"
+
+[[files]]
+file = "config/gear_balancer/client.json"
+hash = "a7848955837bc0177d8bedbd8ecaf21f99c72eef0af74900f89954835cf61744"
+
+[[files]]
+file = "config/gear_balancer/server.json"
+hash = "599b9f26ed027252cdf2e9f5c1700745f12f501e38ae9833c43e133121c22423"
+
+[[files]]
+file = "config/gear_balancer/ui.json"
+hash = "0d7a0e01d3994e0691e67b28c49835c14bbcf7201669adfd0b462e2ffbb40be9"
 
 [[files]]
 file = "config/hybrid_aquatic.json"
@@ -1280,18 +2776,6 @@ file = "config/immersivelanterns-client.toml"
 hash = "abb59a056d69a8d555be98337bb9ce9099dc258348c379b78ecad7cfb44da56f"
 
 [[files]]
-file = "config/immersiveores/enderium-common.toml"
-hash = "21edb98fd140665251e42b6b9b7f15335d21fe04162b41b103756c9fe156da98"
-
-[[files]]
-file = "config/immersiveores/vibranium-common.toml"
-hash = "0f5a860d501148617a5c9a5fe2700cbfdcd1cd4a78963e5eafc2950287564f11"
-
-[[files]]
-file = "config/immersiveores/vulpus-common.toml"
-hash = "bf9f4eebe0d298c74c7509d5336878adb89f1cb4766dbb804ecbc7082dcf1156"
-
-[[files]]
 file = "config/immersiveoverlays.json"
 hash = "3826b8194178be63494585a155157030b568798ef3751109ae9148ba30171fbb"
 
@@ -1309,7 +2793,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "0af8d94e16ec34445c4321c6aa2a27f98b65b681adc9166615839c39e3844231"
+hash = "d375a87c902364eaa8952de3473632163500a06cbcaaf7c3f6321194ba017b96"
 preserve = true
 
 [[files]]
@@ -1323,10 +2807,6 @@ hash = "f7f6e254876cbbca4b408aa3dd54bb9eeb3844b732cc68515e11a9df95ac9348"
 [[files]]
 file = "config/irons_rpg_tweaks-server.toml"
 hash = "edbfde834bde988048cd6a48782f57edb14bcbbd0f01e8c7fe7e09113bd46d3a"
-
-[[files]]
-file = "config/item_descriptions.toml"
-hash = "d65f8a49dff83b3a33bf1a60d066f16bcc61313d86a3b284fb20ca7090f3a6f5"
 
 [[files]]
 file = "config/itemphysiclite-client.json"
@@ -1417,8 +2897,20 @@ file = "config/letmedespawn/letmedespawn.json5"
 hash = "1334df0a2e9c4e4d0938b3eb19c1a0fa2d29d8090838797259de0865d3bbec88"
 
 [[files]]
+file = "config/libjf_config_core_v2.json5"
+hash = "fd865b43fb98266a3e8cb90ed6cdf2c18ed5f488e17f6844c051802cdc719e6c"
+
+[[files]]
+file = "config/libjf_translate_v1.json5"
+hash = "ee06e87a5b40f4449f452c73c1cbe005101bd8361ef78dd0469371e7e168217f"
+
+[[files]]
+file = "config/libjf_web_v1.json5"
+hash = "a3570ac89dcdefb90e242ba728e71a90e43fa0201b1de3b81f02619ebf27eda0"
+
+[[files]]
 file = "config/libtooltips-client.toml"
-hash = "16f3c870c09819d23fdf138f630852ed523a8a92c0101ab215d78fa38f3412a0"
+hash = "3d22c035f212734ebac6ce02312424a0e16a075a9e0b6d1a46d4cf17ff580b36"
 
 [[files]]
 file = "config/lithium.properties"
@@ -1462,7 +2954,7 @@ hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "a6eef930d175bd2ed9cf2b53df77c6f7ecadf1308db1db577aff6e47c7b59c72"
+hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
 
 [[files]]
 file = "config/modonomicon-client.toml"
@@ -1474,7 +2966,7 @@ hash = "db860fe96eacfed4d731e6b129ef189aaec81faf2df88f978f5bcbc4d7fc99d8"
 
 [[files]]
 file = "config/moonlight-client.toml"
-hash = "70bf06a1baa99b6c6edbe9a324ccfe5f92536ba4eebee90523dfddd22554d07a"
+hash = "ff882ce9fa798be0764a564b0cdfd753b6d0dd0a8307700a34569bfd998a3adf"
 
 [[files]]
 file = "config/moonlight-common.toml"
@@ -1526,7 +3018,7 @@ hash = "8af95ee00d1b39c7cf2341412a514cad56b5246fa607458365a5c6c1197d82eb"
 
 [[files]]
 file = "config/nomansland-client.toml"
-hash = "cfb0e78ca8cde99032f5f87c37a6d5c2cd186f64aaec6f45c05d3a03cfb8cc14"
+hash = "148681eb1fa3ba4ed776e880502878b4668e45a5b6a3ba6139511f7511b2b215"
 
 [[files]]
 file = "config/nomansland-common.toml"
@@ -1535,22 +3027,6 @@ hash = "bf0d0efb89040902bf92e8ce463cc8bd7fe5f0f5ab1d48b2dab9e568e6355ec1"
 [[files]]
 file = "config/nomansland-startup.toml"
 hash = "86fe62cce76652440804eee004ff387eb10de0a1cde679cd0cfcc4d49b78d867"
-
-[[files]]
-file = "config/numismatics-client.toml"
-hash = "1465819a541da2c4933be952d5af84298633fb24220437dbbe25ed89a1b45c23"
-
-[[files]]
-file = "config/numismatics-common.toml"
-hash = "67330b19e5cdf7d84377cb760a6f01b1e60c0ab6f3d92c10c38f5d4af4475c68"
-
-[[files]]
-file = "config/numismatics-server.toml"
-hash = "0066e12634bdec56ed5c794f1cce2e9d5d315ed6dc8dd76ee9ce48fecb5854bd"
-
-[[files]]
-file = "config/openpartiesandclaims-server.toml"
-hash = "a989316aca5e3023a7f8e4b7308313ad5944da10514df49bf950ffa38c5da38b"
 
 [[files]]
 file = "config/packed_packs/__version.json"
@@ -1566,7 +3042,7 @@ hash = "5f2f84e2db28e1c3d7d36c2bb8fea85fefbd609344b1a9e24f878ebb8e7e8a67"
 
 [[files]]
 file = "config/packed_packs/preferences.properties"
-hash = "4a0c832b85d980a671a58a2efd6957e6bdc129ea03896897757e669af88993c9"
+hash = "8df395cb05789fa1ad9f3ef017cb3ee45f347754b0a4a0f1c3ccbec13e6c4942"
 
 [[files]]
 file = "config/placebo.cfg"
@@ -1578,7 +3054,7 @@ hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "a7a534d985e95d2923f38521e3fb5a584eeaa86a1738edb3df690f8c0653356f"
+hash = "aca789540ed0da392097ff96a4a61cd2b38e600bacc1329bd9cae130523e6d00"
 
 [[files]]
 file = "config/railways-client.toml"
@@ -1601,6 +3077,10 @@ file = "config/resourceful-config-web.json"
 hash = "1e52f940bf3953d366c625c9f8b3a6214e2cb670b395352cf72f383e75c18089"
 
 [[files]]
+file = "config/respackopts/_respackopts.conf"
+hash = "8e42c76481421e2b3f3c83481e3920319b78b69c6c987e02e4c52bc7ea4e1be4"
+
+[[files]]
 file = "config/ribbits-neoforge-1_21_1.toml"
 hash = "d7426d0b5c3cce1e3be82c6b68bb833efdcde4a52b3b4825502b5b26ee1e8043"
 
@@ -1611,6 +3091,10 @@ hash = "671ee75b5333f98d3a9b92fcfcc79c7df7a6b4c0e5cda025a7b449ab79562b2b"
 [[files]]
 file = "config/roxy-compat.json"
 hash = "ad67856bbc781758de6263a865ae40c3824bfaa0369a013f4f1c0e932b1f7b08"
+
+[[files]]
+file = "config/roxy-fog.json"
+hash = "0cbae1446842d9ff0a77c20617571500b60abb06d0035690349ba0dff0bea132"
 
 [[files]]
 file = "config/sauce-server.toml"
@@ -1654,7 +3138,7 @@ hash = "9f38aaa718003c14232dc4abbb91d399bfb3e8fa11ad6d69ba04cbb287b1225b"
 
 [[files]]
 file = "config/serilum/collective.json"
-hash = "c1115e396f14d4edec42b8f5019df91b50a4b7e1957e8318eca2df5e1878ddb1"
+hash = "aec2f886b9a15b4bcd4ad759a7f9e3b5e4a03f6d523ac07d6d2ac503a76638d1"
 
 [[files]]
 file = "config/serilum/guicompass.json"
@@ -1730,7 +3214,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+hash = "ef3242a314c4311b64b88ce016acea790d42a35f7c81f0a02934841e64efcda1"
 preserve = true
 
 [[files]]
@@ -1771,11 +3255,11 @@ hash = "0a19036936420b0045fab196758eacb65f31e8560d41b858a6afebe63208f4a0"
 
 [[files]]
 file = "config/starcatcher-client.toml"
-hash = "5ba2d3e0170f957bf94c8dc06f83a1a92e0b256fd7e04011c0f57a6d32cdf2c8"
+hash = "183f7bcbc15af22fb2aa882af16da9299f333e9c87f04aa25679112adb309590"
 
 [[files]]
 file = "config/starcatcher-server.toml"
-hash = "d80bc2daa7c7e629d79ae344dbbc0864e9187000e176f5d6c8d77c2524529d5e"
+hash = "84b75e4cf0c4a174a1890d2c0ad2b0e9ad32470d68f914b8b29366ef3b0bc8c1"
 
 [[files]]
 file = "config/streamsreflowing-client.properties"
@@ -1875,7 +3359,7 @@ hash = "6cdc1e654ec009f8aee1d01d85792d3455981faac8df0d84c9dad4f8bc3d5a82"
 
 [[files]]
 file = "config/supplementaries-common.toml"
-hash = "a55291a14e37be7c3ef78e2774df3765f785ad53c6e6e6fe07b7d6b554fa2c4e"
+hash = "74362bed4500ea8f5750cd61aca90c3966e86d2193d4abf09d52cc6f1563b8dc"
 
 [[files]]
 file = "config/tectonic.json"
@@ -1884,6 +3368,14 @@ hash = "ebea74e25dc2e0c41952bed3e68eb4e3214dfeeaa2463a22faefa050d780eb3f"
 [[files]]
 file = "config/terrablender.toml"
 hash = "cff6a9a0d415b19b9852844c0ad5bb2b1cfdb9fce12e729e7228a6521fc95927"
+
+[[files]]
+file = "config/the_beyond-client.toml"
+hash = "1f0d0ff26a233867309e43a6ee06bbfc2c168ce6549226d353a6a1e466b93d95"
+
+[[files]]
+file = "config/the_beyond-common.toml"
+hash = "7cc35c09b8bb4dc2d0896e0ac685e499fc1b71a9a2941faccfcd59723a649805"
 
 [[files]]
 file = "config/tinymultiblocklib-client.toml"
@@ -1932,23 +3424,19 @@ hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "eda1e0489d19e4940ffd5526c5021bb1a4e18f95235af460be1dd4642f506a89"
+hash = "425772e68d0e0e50bb5f67be7af982444718942a6a90d5f3617448b894e8b6cd"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
-hash = "aa5a4d65460b8d1ec0d7fa1fa353b6f9785704dd2200c875906bfa36c2f34850"
+hash = "d14183e76bed4a5eb53dda3ec642ca1c4ba5565165db5fa9365581349a36b2f2"
 
 [[files]]
 file = "config/voxy-config.json"
-hash = "2a399fe988f8a20ccf1eb118924ceeb856d76eb3b6ef83f918eb64ba92b3ede3"
+hash = "f2c19ff06198548b1f8e4218620d7e9552200561b6190248ed00496fe9166315"
 
 [[files]]
 file = "config/voxyseedgen.json"
-hash = "0c704526dd9f906863b4ffd49e3589a20faf9e42712d1f1a346eeb9260a5b77f"
-
-[[files]]
-file = "config/voxyworldgenv2.json"
-hash = "7c8b8b4f1fa12fba7bc27f073e7bfa3ccbe7dbf1f85a38c977c78e88a10f8d60"
+hash = "1414314190200de63b83df557d9d2ef830da728aa0ed54bd6e0fd12a66347484"
 
 [[files]]
 file = "config/watut-client.toml"
@@ -1969,87 +3457,6 @@ hash = "77c32650cc543180e5d03cf079956b631da769ef0c845cc75f34d95718be91f3"
 [[files]]
 file = "config/whitenoise-client.toml"
 hash = "00c6e34f0adbb41db954d296fd7c55dc3412463a38038dc836626433dd7f6d92"
-
-[[files]]
-file = "config/xaero-fair-play.json"
-hash = "e88889e1b5afebaa1529286ff471633616f1722580b0dfc72f39e236f29d57a7"
-
-[[files]]
-file = "config/xaero/lib/client.cfg"
-hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
-
-[[files]]
-file = "config/xaero/lib/common.cfg"
-hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
-
-[[files]]
-file = "config/xaero/lib/profiles/default.cfg"
-hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
-
-[[files]]
-file = "config/xaero/lib/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
-
-[[files]]
-file = "config/xaero/minimap/client.cfg"
-hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
-preserve = true
-
-[[files]]
-file = "config/xaero/minimap/common.cfg"
-hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
-
-[[files]]
-file = "config/xaero/minimap/default_radar_categories_client.json"
-hash = "d44155ad6524baf93af689dcc2f7bab16d1989475f4c91a88ee526687e4957ec"
-preserve = true
-
-[[files]]
-file = "config/xaero/minimap/default_radar_categories_server.json"
-hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
-
-[[files]]
-file = "config/xaero/minimap/profiles/default.cfg"
-hash = "f9ce478a7263a91a9234e4b6414fce1e4b1a62968350d0557d594d1ff78bab74"
-
-[[files]]
-file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
-hash = "d44155ad6524baf93af689dcc2f7bab16d1989475f4c91a88ee526687e4957ec"
-
-[[files]]
-file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
-hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
-
-[[files]]
-file = "config/xaero/minimap/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
-
-[[files]]
-file = "config/xaero/world-map/client.cfg"
-hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
-preserve = true
-
-[[files]]
-file = "config/xaero/world-map/common.cfg"
-hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
-
-[[files]]
-file = "config/xaero/world-map/profiles/default.cfg"
-hash = "aaeea6b2f4468261cbd6c112e9a9e773a89979f2751e49b69a616d15fe995bb9"
-preserve = true
-
-[[files]]
-file = "config/xaero/world-map/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
-
-[[files]]
-file = "config/xaerohud.txt"
-hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
-preserve = true
-
-[[files]]
-file = "config/xaeropatreon.txt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/yacl.json5"
@@ -2086,6 +3493,10 @@ hash = "41e5a64b0ab313008d1622aa55b8644d16d93893233fdc0bf29cb82a6c6e118e"
 [[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
+
+[[files]]
+file = "kubejs/client_scripts/nether_fog.js"
+hash = "fa0a2c27180beda35bb39b06afe7b49de44008c727ac13d5e9bbab2f019bcef1"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -2148,6 +3559,10 @@ file = "kubejs/server_scripts/create_stone_gen.js"
 hash = "4bc4d8263e7e8fda9845c74e0d00fad93418c4a927a885ce03bae79dbb47135e"
 
 [[files]]
+file = "kubejs/server_scripts/disabled_enchantments.js"
+hash = "96432f121df120fa7db8d8aa3173a8d29b84667b8f100a0c488364c9559b65e3"
+
+[[files]]
 file = "kubejs/server_scripts/main.js"
 hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
@@ -2169,7 +3584,7 @@ hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
-hash = "17b71f3eaca77e12615aa5a310158d1d607e8484cb598b63166daabb1a75e411"
+hash = "fb5387d281e5b18ec1171c36e06a22a3eca6a54731a2291644a9854c96fab584"
 metafile = true
 
 [[files]]
@@ -2179,12 +3594,12 @@ metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "c81b79ed857617a923be2ce6e7cb96690782c9c4125fd4a4151a5a877e5fc17c"
+hash = "a26129bb631ec7986a8665d28676541f9677a933acd9e6ec5591f26f674872e0"
 metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "6ff026a3e739ddb0f4a8ab48b3fd491b26e6bf5428e315880593413e1a807956"
+hash = "7a2a5477187b02d193ea2a224d0d36fcc05673b6d9e5ee6e634ad474da495efb"
 metafile = true
 
 [[files]]
@@ -2195,11 +3610,6 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "022a1984164002a2d5a3fbee0367c2a06825064c928c4ebef6b93b567d4fac9b"
-metafile = true
-
-[[files]]
-file = "mods/arms-n-curios.pw.toml"
-hash = "5ca82f4efabd0ad7a7b859a4284353617361799aed45d1e0c70f5511beab7ed3"
 metafile = true
 
 [[files]]
@@ -2218,13 +3628,8 @@ hash = "3a15c797fb9a7c7006257cb75be6dc7ec5deca06806d95e3d39d1bc35a415b2c"
 metafile = true
 
 [[files]]
-file = "mods/artifice-create-recipes.pw.toml"
-hash = "ee5f50773d33fa5a40c5c91223aead0b2fef3a8c2923b9e4545c443b772d0622"
-metafile = true
-
-[[files]]
 file = "mods/ascendant-arcana.pw.toml"
-hash = "6a779edb3f25da701e4615f916a10b2818258e2d0e42b8d760ea16efe99cab70"
+hash = "c50f8cb7044463da94242eeffcdef14b69f5ef4e23f4ec33142593134c44be45"
 metafile = true
 
 [[files]]
@@ -2338,11 +3743,6 @@ hash = "706596edb4ec05e43df3cfd009c12e6259d6da39f254b5a1f6c3847cb7182007"
 metafile = true
 
 [[files]]
-file = "mods/c2me-ocl.pw.toml"
-hash = "860093c92693618283c7aed143ae8e0074f40d37236eb674af715cfb85d16a02"
-metafile = true
-
-[[files]]
 file = "mods/caelus.pw.toml"
 hash = "00fe903f50d7d7ef14daad0f2b812cbaaea44abbe67a2ceca76c07977d396968"
 metafile = true
@@ -2383,13 +3783,18 @@ hash = "84690f83bfb58a37ba754d1c5c76ff5398e9e826cd1f6ede3b5c55e0776b7147"
 metafile = true
 
 [[files]]
+file = "mods/chunk-loaders.pw.toml"
+hash = "798e8acfcc2c12061d6bdbc9ca4c1139bc170232664ac6bc956333cf9ec734ee"
+metafile = true
+
+[[files]]
 file = "mods/chunksmith.pw.toml"
-hash = "28a3f84b4948fa9ba03e918268356483f65e066e17caf8b43304f695fe07c62f"
+hash = "89baaf993e513e0d50cf0fdaba483dc1382c56f5f30dfde506fd830b3eafc10b"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "bbb1b03620f9fb4a257d196d854ed5ce3ca130799cd8553708177f7baa8f878d"
+hash = "ec940b8754c97da96b8903c5a8cbae54fa573db81362272514f3becb0ebe6aa4"
 metafile = true
 
 [[files]]
@@ -2399,12 +3804,12 @@ metafile = true
 
 [[files]]
 file = "mods/clutternomore.pw.toml"
-hash = "ee8ee487168b33e592111f68f29b08c01618b4053093ca5e9b68c1b06006fc13"
+hash = "7135f291ec67cf6f3e0838a870f5852486541eddaf650a4b773d897713e0343e"
 metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "05c5e75aab3aa6d059c98544cf769f0a427f9ec91b3afcac5fd4a21607795d00"
+hash = "be8755b50478f2e4b8d6196c90d30c2dbacf464332d1563bc3e7a7723bf432f1"
 metafile = true
 
 [[files]]
@@ -2428,8 +3833,13 @@ hash = "f931374624be8a6b4d87b5c6d430fc93111a22049e0b0c40b2406934f508c501"
 metafile = true
 
 [[files]]
-file = "mods/config-overhauled.pw.toml"
-hash = "1fe23f03bbeff98f3d4517df1a775079cb09e95244d1d6d3615cc4c84f8724c8"
+file = "mods/connected-paths-mod.pw.toml"
+hash = "75b08941cf8096397482b489517515154b4e99b18ba7ade03c82c49a0af49606"
+metafile = true
+
+[[files]]
+file = "mods/continuity-neoforged.pw.toml"
+hash = "78e09c6079940aca9ae06af09208fb757d2c2fa35470ffd9fa4d8b7878270baa"
 metafile = true
 
 [[files]]
@@ -2523,11 +3933,6 @@ hash = "f5b895836b05c6ef1ab50040eec143023560b2c34203ad9fc1e44497ce3f30d5"
 metafile = true
 
 [[files]]
-file = "mods/create-power-loader.pw.toml"
-hash = "7781eb9b4e79d7b3444f265d19759296389a38739b5b6ac997331ade46e223c1"
-metafile = true
-
-[[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "2f9f0e374fb06d60fdd76646b3cac69e29a39e3ae7211d1399dbc2ca3d4028cf"
 metafile = true
@@ -2549,7 +3954,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "e4f4597577967d8f9771961bdec9fb5311957137af6ec6434ebc10d4744e2e36"
+hash = "49048cc1fd7c02b4d71173c33da3cea7b69f808c3f1f413435862b89c3ddfbba"
 metafile = true
 
 [[files]]
@@ -2559,7 +3964,7 @@ metafile = true
 
 [[files]]
 file = "mods/critters-and-companions.pw.toml"
-hash = "1e398b6f67461f521fdb55f6882e3e6dd8c446f7f6c322a515f9206d24a8325c"
+hash = "a7054f4cbaba6371b91162add3f252e09867925ede6f1f811d4a372a3a4d21cf"
 metafile = true
 
 [[files]]
@@ -2584,7 +3989,7 @@ metafile = true
 
 [[files]]
 file = "mods/deployer.pw.toml"
-hash = "2477cec0243f0232d948c9475d27b7eb468c67f1f23713fab2a97297ddc148aa"
+hash = "5f51a4c45e808f70ced736f58abcf6e5616630d6ff60cf985da74c9f3737dd2b"
 metafile = true
 
 [[files]]
@@ -2679,12 +4084,12 @@ metafile = true
 
 [[files]]
 file = "mods/extra-gauges.pw.toml"
-hash = "8bce2b9382a91da6877a8417fdcf1d5b241f484e38eca885bbc66142b5450f12"
+hash = "44177dbe6d11d264628a5ad2226a323f11c5f99d34900ab91d720d3949d5d491"
 metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "82e2f336040a247ab6fd9a5cf04f15ce2809b291c2a9d1dcfb37de2a55df3592"
+hash = "93c43c030d3239f21a2619ecff62275b9fb806e28aba922e83c38e86ab63ccba"
 metafile = true
 
 [[files]]
@@ -2709,7 +4114,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgified-fabric-api.pw.toml"
-hash = "973a580d85f2eb72c5ad667b5f97983231f6ea8015e4f03d7f8f6b99f153183e"
+hash = "16dd0da56f0da2a3f667de175ecac551bb039609004afb97569da7198bd7e84b"
 metafile = true
 
 [[files]]
@@ -2724,7 +4129,7 @@ metafile = true
 
 [[files]]
 file = "mods/fwa.pw.toml"
-hash = "ea121100a3bdd74b53ec703cf13f90118f707841a3b17516abfd8c20fbcc3a9d"
+hash = "519feaacc745d987d3caffbc12a65aa62b66c7c08395ef2a30706d84432b18e9"
 metafile = true
 
 [[files]]
@@ -2740,6 +4145,11 @@ metafile = true
 [[files]]
 file = "mods/galosphere.pw.toml"
 hash = "aafdb655cbabe2b2fced6e363a8037c1834bc5bd14d53dbdecff13b3a4b31094"
+metafile = true
+
+[[files]]
+file = "mods/gear-balancer.pw.toml"
+hash = "a8d02ad7dac2a5a2d741bef4f6cc7065de4daa959998dd3de0ee155cf3bfeeb1"
 metafile = true
 
 [[files]]
@@ -2778,43 +4188,13 @@ hash = "691110599741a7a3d23a56f7bdc775ec34e17972882c61c8261d2988f86dd1ca"
 metafile = true
 
 [[files]]
-file = "mods/idas.pw.toml"
-hash = "53860e4bbc23753178631e55df9c8ff1ef8647c796f5189264e0ca6b9eab7b53"
-metafile = true
-
-[[files]]
-file = "mods/immediatelyfast.pw.toml"
-hash = "874bb5429b8aeb86ecf40df843cad9a84db1658eacf5127b79c31877a91f000a"
-metafile = true
-
-[[files]]
 file = "mods/immersive-lanterns-unofficial-patch.pw.toml"
 hash = "e58da0bb6c641caa63f3bec70c6277fdabee056b52bcf7d5ccba5ad3ca2fac7d"
 metafile = true
 
 [[files]]
-file = "mods/immersive-ores.pw.toml"
-hash = "f51099f41c4086bdaaec792c64fe378c887a336e8f582be2976ad8a874a691ba"
-metafile = true
-
-[[files]]
 file = "mods/immersive-overlays.pw.toml"
 hash = "14f65d235be95bc8eb814519f11d8e5e14c79698b25a2318f5bacd3bb43d3b32"
-metafile = true
-
-[[files]]
-file = "mods/immersive-seasons.pw.toml"
-hash = "0804e93e2dd428455f6d967e1698dce127d7e2471fd2cb663cb388e72c138d0c"
-metafile = true
-
-[[files]]
-file = "mods/integrated-api.pw.toml"
-hash = "ea3ac90fa114ce20caa43e554f60c7585fa8f4f9fdf2b7c8c0aa91332984320a"
-metafile = true
-
-[[files]]
-file = "mods/integrated-stronghold.pw.toml"
-hash = "cbd37aca75ab07c8e51b95d85c52122081150ae1efb1e495e52da49d7c612abd"
 metafile = true
 
 [[files]]
@@ -2830,16 +4210,6 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "307241b914af31367b9b2725edaf6781e80bf82edb755d9d967828a7e8c17870"
-metafile = true
-
-[[files]]
-file = "mods/irons-arms-n-artifice-hand-fix.pw.toml"
-hash = "dfd01fdf8a6c0e660c0f25f124f6d99c80786e217ca6ac2cba104d87f2ae1df2"
-metafile = true
-
-[[files]]
-file = "mods/irons-artifice.pw.toml"
-hash = "61c27773bfa848fda0f3d8276c9114941ed4fac823cc64e3778e9a4ce74b0c0a"
 metafile = true
 
 [[files]]
@@ -2898,8 +4268,13 @@ hash = "6ed0122c347a35d25d07c3c92c7cb633d63150234c2721e46d6f0c5ed6d5d26e"
 metafile = true
 
 [[files]]
+file = "mods/libjf.pw.toml"
+hash = "44b41cfdc5134e5d100e02888ba3ee6f110fb26a8266ae0671e7974945118044"
+metafile = true
+
+[[files]]
 file = "mods/libtooltips.pw.toml"
-hash = "26f5e67d6e315fc46ff5d3fe49c118354eef5015ddce3c3a5b8025f992fd3828"
+hash = "39e4e11c15168f8e83d323d3352dff9cfb628cd0c1264faf117f0847fd272ee3"
 metafile = true
 
 [[files]]
@@ -2943,11 +4318,6 @@ hash = "50c7600dd9668734360f2350e1f5c6ca338a77c42500fd9834e9fbad82d40e45"
 metafile = true
 
 [[files]]
-file = "mods/mes-moogs-end-structures.pw.toml"
-hash = "f0ce5bf9f93cdd8f8549fd11a19f5f087134b4f8865d5d335a83385a8b55be70"
-metafile = true
-
-[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "cf50f00f1c343948b17999c60174c09d7dc518283b3e10ce41eb3b45135f8bcc"
 metafile = true
@@ -2955,11 +4325,6 @@ metafile = true
 [[files]]
 file = "mods/mmmmmmmmmmmm.pw.toml"
 hash = "17f91ed046bd40d1726e3e3060f6a8ce638f0edb718bcd8de9cfbf7a86cdf3c4"
-metafile = true
-
-[[files]]
-file = "mods/mns-moogs-nether-structures.pw.toml"
-hash = "5660236e6aac4b9e72e87656a0e37039c1781cfca92bb5696439a399d197ac1d"
 metafile = true
 
 [[files]]
@@ -2973,18 +4338,13 @@ hash = "bc11a2c5fd9b7d7bebc77892298a6cdb831c3bbbd3d6be847ea707b7d00ef27f"
 metafile = true
 
 [[files]]
-file = "mods/moogs-structure-lib.pw.toml"
-hash = "3ef9003a439e6737160ee87bc47eb612fda35d6e01bc750a21c5e1d0f15be43d"
-metafile = true
-
-[[files]]
 file = "mods/moonlight.pw.toml"
-hash = "7678e6b9816561b78cfbe7fbc9888d501782c965449fe435c171c9be15af2c65"
+hash = "1f13945372a97ae842b484f272dd81b3f86ce37c7f30be92304c43b2c7f7c3b1"
 metafile = true
 
 [[files]]
 file = "mods/mossylib.pw.toml"
-hash = "bfdb7cb93212674c4a0b35becc4c600b7bb90f98f3a46027f32e5b1907db8120"
+hash = "b1cff7ad2990a5145d6ffa712febc9611c58b242daa892e3240cf8638b046971"
 metafile = true
 
 [[files]]
@@ -3009,17 +4369,12 @@ metafile = true
 
 [[files]]
 file = "mods/no-mans-land.pw.toml"
-hash = "3d30840602b004b757e8684a4954bcd9dd0502675e54fc3f6882af51a9d7960e"
+hash = "7936dffc5099b03abcaaad1c7fb4c472c34124afb6cb4767e1cea46119fe48fd"
 metafile = true
 
 [[files]]
 file = "mods/notenoughrecipebook.pw.toml"
 hash = "4a794349c7541b364bc68b24a133b286925e282809e6cc1cc441f8da9680bb9d"
-metafile = true
-
-[[files]]
-file = "mods/numismatics.pw.toml"
-hash = "e924937e7e4e814d0edfa9773756eff51f5346a322813fde1098c7183b1b6d5d"
 metafile = true
 
 [[files]]
@@ -3053,11 +4408,6 @@ hash = "57daa7e12a389a86131766d0bb629bc89239395acec8688a1e5b7a1d8afaf605"
 metafile = true
 
 [[files]]
-file = "mods/quark.pw.toml"
-hash = "1e3e97a9e923ba3213a6e480e713cb2c5404316b293e84d3e43658839b867fdb"
-metafile = true
-
-[[files]]
 file = "mods/rapid-leaf-decay.pw.toml"
 hash = "226f7679019d230b1992312c0b625e9f91544f451ba316671deec81256a365ab"
 metafile = true
@@ -3070,6 +4420,11 @@ metafile = true
 [[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "5c8ddc8c17c5e812825ed22bfa76091b14549e144b654d98b6e0da612e9cddfa"
+metafile = true
+
+[[files]]
+file = "mods/respackopts.pw.toml"
+hash = "7ff969c979f86ba6ded89d723e05d434a532b1fde8a86c6de1d104aa1454151a"
 metafile = true
 
 [[files]]
@@ -3119,7 +4474,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "c8e81072522c8265fef708e97fa586a70ac497d532a7d85bca1eea3107ac369a"
+hash = "1dcefa921bc1d17e7dd2e034b1b867f496d831a995e0fe94b5a3b206ff7a8f6d"
 metafile = true
 
 [[files]]
@@ -3144,7 +4499,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "def6b3060c3f564656a2c53c08cd115ffc15ed22bf2da8df5a2d6c3a34438c94"
+hash = "81b438ca3a6f3c497a05d57c03d91007cbddac11cb0a90a3451b4a6cae37d768"
 metafile = true
 
 [[files]]
@@ -3154,7 +4509,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "2ee505c227f0b0ff569803a430238e609cf4b90480a8aec80da47ea7630b83ca"
+hash = "c5cef99f13a9b7b2a64d40acf096f0ce4d488f0389e6538b8d11d7dac3efa0d6"
 metafile = true
 
 [[files]]
@@ -3174,7 +4529,7 @@ metafile = true
 
 [[files]]
 file = "mods/starcatcher.pw.toml"
-hash = "548d008747df24cf7c54109c43bc3338a37bdd6c9f83d06939303210b5fd15ec"
+hash = "65bf33312cef30dbed4d699cf14e996f27cea8469414e27ceb409d188cead52f"
 metafile = true
 
 [[files]]
@@ -3194,12 +4549,12 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "31d748f763bc0d5d9a5f0f7803ed45838eb31a8230f331e70ab77281cc6cd7fe"
+hash = "b9d641583bab26aae42490525e702683f525f214d2473613de6279a094b21937"
 metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "e43465d0682ebc6b64685bd14bdb034051a8bc528508adae5f1d36c5f95f56a9"
+hash = "8bf1769e982d3f45d4fd71faeb6c702b192aa6634eff7df91061f663ed6ae3ac"
 metafile = true
 
 [[files]]
@@ -3210,6 +4565,11 @@ metafile = true
 [[files]]
 file = "mods/terrablender.pw.toml"
 hash = "74db7f932d59dbb5ed32615d68502b7329460b70649e00a55b0e0f2cd668c215"
+metafile = true
+
+[[files]]
+file = "mods/the-beyond.pw.toml"
+hash = "e6fef1a4fc0344655710b83a171d50f3b2949b6f98a4746996ae8f768855be08"
 metafile = true
 
 [[files]]
@@ -3233,8 +4593,13 @@ hash = "89131448e4940876cbe71e97c6ccb16b984014a2105ff3b6b0519ea92e9539ec"
 metafile = true
 
 [[files]]
+file = "mods/voxy-seedgen.pw.toml"
+hash = "5b5639b430d1fbf258c872ee9eff97ca417aeb584cbdb276d97f052d44c96fd2"
+metafile = true
+
+[[files]]
 file = "mods/voxy.pw.toml"
-hash = "90d1736dffa36da6d9fc3154ec28771a090b95600cf1bd18118babd703cc0550"
+hash = "698510fac5bfdab49b176e19d0d3da277637e3b25d62d03f58bc3b85fdfc9b01"
 metafile = true
 
 [[files]]
@@ -3264,7 +4629,7 @@ metafile = true
 
 [[files]]
 file = "mods/yungs-better-caves.pw.toml"
-hash = "550bc4eb8a833a04cc74d5fee2e12476e69a7e4453bfe884e20e5a5b81bfac53"
+hash = "b8baa492329f4b47795c6a1264cb8a2459170f075758fa34ca34062db10e72ff"
 metafile = true
 
 [[files]]
@@ -3324,7 +4689,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/Mellow v3.5.zip.txt"
-hash = "22f60e3732e434d472ddfe058174e08b86ae53ef08b79a44ef039d5aa08c7928"
+hash = "130f66ba2dd44787e9b32171788fbe1bbcb927bbe10752941f14871f108df85d"
 preserve = true
 
 [[files]]
@@ -3339,5 +4704,5 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/photon_v1.4.zip.txt"
-hash = "21bc7808fa13e8d03308fbd0dc70f177ff350f99b3e4d6d1f408d0edc2010acc"
+hash = "ee4baac90ca5b3a7b9fe9edc8302e7087e5287b7a546192793cc3110efca90e2"
 preserve = true

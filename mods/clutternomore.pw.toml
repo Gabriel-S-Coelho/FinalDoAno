@@ -1,36 +1,28 @@
-filename = 'clutternomore-neoforge-3.1.5+1.21.1.jar'
+filename = 'clutternomore-neoforge-3.1.6+1.21.1.jar'
 name = 'Clutter No More'
 side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '3.1.5+1.21.1-neoforge'
+x-prismlauncher-version-number = '3.1.6+1.21.1-neoforge'
 
 [download]
-hash = 'd80db775d0f7f6eb632e39ce85ac5b9b179dedf13be4b53bf759f171c939ba1a1d65665e8ef34173dda82b2a0d3594b4406adb942f436d3e70d7c8abd22f783f'
+hash = '621d1d32cedf60ffe95e1c9698a9daeb841fa211ed744116eda447e01255b54b663118fb0b9a189f78c90839fe14c305eefc63c44f8d17d6b0f172abcbeb7d44'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/ewyjbmG4/versions/NJqJV2Jb/clutternomore-neoforge-3.1.5%2B1.21.1.jar'
+url = 'https://cdn.modrinth.com/data/ewyjbmG4/versions/ScAXu7TY/clutternomore-neoforge-3.1.6%2B1.21.1.jar'
 
 [update.modrinth]
 mod-id = 'ewyjbmG4'
-version = 'NJqJV2Jb'
+version = 'ScAXu7TY'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'osYR3F5j'
+addonId = 'u6dRKJwZ'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'fRiHVvU7'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'LNytGWDc'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'u6dRKJwZ'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -39,4 +31,12 @@ type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'DOUdJVEm'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'osYR3F5j'
 type = 'OPTIONAL'

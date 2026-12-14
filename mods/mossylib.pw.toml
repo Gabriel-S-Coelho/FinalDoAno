@@ -1,21 +1,21 @@
-filename = 'MossyLib-2.0.0+1.21.1+neoforge.jar'
+filename = 'MossyLib-2.1.0+1.21.1+neoforge.jar'
 name = 'MossyLib'
-side = 'client'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '2.0.0+1.21.1+neoforge'
+x-prismlauncher-version-number = '2.1.0+1.21.1+neoforge'
 
 [download]
-hash = '35d1a634c70b0daf2d664d8351e3895c0963707e569533ac97d197312978ef684955adb1c47795f6f4ef731e32b99e9ba9a5e7c6b8aed5d96e120b975292b5bb'
+hash = '81a72b2684db5cc74ca637d184003886a9bbeecbfd5f0d20c3d51d56669d1e000a73775b7a271f1ceffd33d550e3fd2a2da3a9f5a9ce8e9783eab30cd571d71a'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/ffLDUGbm/versions/nK9D38gY/MossyLib-2.0.0%2B1.21.1%2Bneoforge.jar'
+url = 'https://cdn.modrinth.com/data/ffLDUGbm/versions/LXeLU3Ai/MossyLib-2.1.0%2B1.21.1%2Bneoforge.jar'
 
 [update.modrinth]
 mod-id = 'ffLDUGbm'
-version = 'nK9D38gY'
+version = 'LXeLU3Ai'
 
 [[x-prismlauncher-dependencies]]
 addonId = '1eAoo2KR'
